@@ -1,0 +1,18 @@
+/* Validation photos to pick from, and the small multiples of "all models on this photo". */
+
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px;
+           margin-top: 10px; max-height: 330px; overflow-y: auto; padding: 2px; }
+.thumb { position: relative; padding: 0; border: 2px solid transparent; border-radius: 6px;
+         overflow: hidden; aspect-ratio: 1; background: var(--page); }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb.selected { border-color: var(--text-primary); }
+.thumb .badge { position: absolute; left: 4px; bottom: 4px; font-size: 10px; padding: 1px 5px;
+                border-radius: 4px; background: rgba(0, 0, 0, 0.72); color: #fff; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px;
+        margin-top: 10px; }
+.mini { border: 1px solid var(--border); border-radius: 8px; padding: 10px; cursor: pointer;
+        background: var(--surface-1); text-align: left; color: inherit; }
+.mini.selected { border-color: var(--pred); box-shadow: inset 0 0 0 1px var(--pred); }
+.mini canvas { display: block; margin: 8px 0; border-radius: 4px; }
+.mini .stats { color: var(--text-secondary); font-size: 12px; font-variant-numeric: tabular-nums; }

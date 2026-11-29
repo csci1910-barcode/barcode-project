@@ -1,0 +1,151 @@
+/* Design tokens (light and dark), reset and shared pieces.
+
+   Colour roles follow the dataviz reference palette (validated with validate_palette.js):
+   - predicted gaps: categorical slot 2 (orange); labelled gaps: slot 1 (blue)
+   - --pos-1..4 / --neg-1..4 around --mid: the diverging blue <-> red scale of the head-to-head
+     matrix (blue arm from the palette's sequential ramp, red arm at the same OKLCH lightness);
+     the blue arm also shades the metric matrix (stronger blue = better). Both arms pass the
+     ordinal checks in both modes, and each blue step stays apart from its red step under
+     simulated colour blindness (worst ΔE 13.1). Dark mode has its own steps, not a flip.
+   - --on-weak / --on-strong: text on steps 1-2 / 3-4 (every pair >= 4.7:1)
+   - status colours only for the restock status, always with an icon and a label */
+
+.viz-root {
+  color-scheme: light;
+  --page: #f9f9f7;
+  --surface-1: #fcfcfb;
+  --text-primary: #0b0b0b;
+  --text-secondary: #52514e;
+  --text-muted: #898781;
+  --grid: #e1e0d9;
+  --axis: #c3c2b7;
+  --border: rgba(11, 11, 11, 0.10);
+  --hover: rgba(11, 11, 11, 0.04);
+  --pred: #eb6834;
+  --truth: #2a78d6;
+  --deemph: #c3c2b7;
+  --good: #0ca30c;
+  --critical: #d03b3b;
+  --pos-1: #86b6ef;
+  --pos-2: #5598e7;
+  --pos-3: #256abf;
+  --pos-4: #104281;
+  --neg-1: #ea9a93;
+  --neg-2: #dd716a;
+  --neg-3: #b13f3c;
+  --neg-4: #762221;
+  --mid: #f0efec;
+  --on-weak: #0b0b0b;
+  --on-strong: #ffffff;
+  --on-mid: #0b0b0b;
+}
+@media (prefers-color-scheme: dark) {
+  :root:where(:not([data-theme="light"])) .viz-root {
+    color-scheme: dark;
+    --page: #0d0d0d;
+    --surface-1: #1a1a19;
+    --text-primary: #f0efec;
+    --text-secondary: #c3c2b7;
+    --text-muted: #898781;
+    --grid: #2c2c2a;
+    --axis: #383835;
+    --border: rgba(255, 255, 255, 0.10);
+    --hover: rgba(255, 255, 255, 0.05);
+    --pred: #d95926;
+    --truth: #3987e5;
+    --deemph: #52514e;
+    --pos-1: #184f95;
+    --pos-2: #256abf;
+    --pos-3: #3987e5;
+    --pos-4: #6da7ec;
+    --neg-1: #892b2a;
+    --neg-2: #b13f3c;
+    --neg-3: #d75853;
+    --neg-4: #e4857e;
+    --mid: #383835;
+    --on-weak: #f0efec;
+    --on-strong: #0b0b0b;
+    --on-mid: #f0efec;
+  }
+}
+:root[data-theme="dark"] .viz-root {
+  color-scheme: dark;
+  --page: #0d0d0d;
+  --surface-1: #1a1a19;
+  --text-primary: #f0efec;
+  --text-secondary: #c3c2b7;
+  --text-muted: #898781;
+  --grid: #2c2c2a;
+  --axis: #383835;
+  --border: rgba(255, 255, 255, 0.10);
+  --hover: rgba(255, 255, 255, 0.05);
+  --pred: #d95926;
+  --truth: #3987e5;
+  --deemph: #52514e;
+  --pos-1: #184f95;
+  --pos-2: #256abf;
+  --pos-3: #3987e5;
+  --pos-4: #6da7ec;
+  --neg-1: #892b2a;
+  --neg-2: #b13f3c;
+  --neg-3: #d75853;
+  --neg-4: #e4857e;
+  --mid: #383835;
+  --on-weak: #f0efec;
+  --on-strong: #0b0b0b;
+  --on-mid: #f0efec;
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; }
+.viz-root {
+  min-height: 100vh;
+  background: var(--page);
+  color: var(--text-primary);
+  font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
+  padding: 20px 24px 40px;
+}
+h1, h2, h3 { margin: 0; font-weight: 600; }
+h1 { font-size: 22px; }
+h2 { font-size: 15px; margin-bottom: 4px; }
+h3 { font-size: 14px; margin-bottom: 2px; }
+p { margin: 0; }
+.muted { color: var(--text-muted); }
+.sub { color: var(--text-secondary); }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+.card {
+  background: var(--surface-1);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 16px;
+}
+
+button, .button {
+  font: inherit; cursor: pointer; border-radius: 6px; padding: 6px 12px;
+  border: 1px solid var(--axis); background: var(--surface-1); color: var(--text-primary);
+}
+button:hover, .button:hover { background: var(--hover); }
+:focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+.button:focus-within { outline: 2px solid var(--text-primary); outline-offset: 2px; }
+button.link { border: 0; padding: 0; background: none; color: var(--text-secondary);
+              text-decoration: underline; font-size: 12px; }
+
+/* tables share one look: hairline rows, numbers in tabular figures */
+table { border-collapse: collapse; width: 100%; font-size: 12px; }
+th, td { text-align: right; padding: 4px 6px; border-bottom: 1px solid var(--grid); white-space: nowrap; }
+th:first-child, td:first-child { text-align: left; }
+th { color: var(--text-secondary); font-weight: 600; }
+td { font-variant-numeric: tabular-nums; }
+caption { text-align: left; color: var(--text-secondary); font-size: 12px; padding-bottom: 6px; }
+.table-wrap { overflow-x: auto; margin-top: 8px; }
+.footnote { color: var(--text-muted); font-size: 12px; margin-top: 6px; }
+.best { font-weight: 700; }
+
+.tooltip { position: fixed; z-index: 10; pointer-events: none; max-width: 300px;
+           background: var(--surface-1); color: var(--text-primary); border: 1px solid var(--border);
+           border-radius: 8px; padding: 8px 10px; box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+           font-size: 12px; }
+.tooltip strong { font-size: 15px; }
+.tooltip .row { color: var(--text-secondary); font-variant-numeric: tabular-nums; }

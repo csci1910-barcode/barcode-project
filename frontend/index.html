@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Empty shelf finder · Team Barcode</title>
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/components/controls.css">
+  <link rel="stylesheet" href="assets/css/components/stage.css">
+  <link rel="stylesheet" href="assets/css/components/stats.css">
+  <link rel="stylesheet" href="assets/css/components/chart.css">
+  <link rel="stylesheet" href="assets/css/components/matrix.css">
+  <link rel="stylesheet" href="assets/css/components/gallery.css">
+</head>
+<body>
+<div class="viz-root" id="root">
+
+  <header class="top">
+    <div>
+      <h1>Empty shelf finder</h1>
+      <p class="sub">Team Barcode · our gap detectors, running locally on this computer</p>
+    </div>
+    <button id="theme" type="button">Dark mode</button>
+  </header>
+
+  <section class="card controls" aria-label="Settings">
+    <label>Model <select id="model"></select></label>
+    <label>Confidence
+      <input id="conf" type="range" min="0.05" max="0.95" step="0.05" value="0.25">
+      <output id="conf-out" for="conf">0.25</output>
+      <span class="hint" id="conf-hint"></span>
+    </label>
+    <label>Restock alert at
+      <input id="alert" type="range" min="5" max="50" step="1" value="15">
+      <output id="alert-out" for="alert">15%</output>
+    </label>
+    <fieldset class="toggles">
+      <legend class="sr-only">Show on the photo</legend>
+      <label><input type="checkbox" id="show-boxes" checked> Gap boxes</label>
+      <label><input type="checkbox" id="show-tiles"> Empty tiles</label>
+      <label><input type="checkbox" id="show-truth" checked> Labelled gaps</label>
+      <label title="Our training photos were stretched to 416×416 by Roboflow. Stretching your photo the same way also stops the model from using photo shape as a shortcut.">
+        <input type="checkbox" id="stretch" checked> Stretch to square, like the training photos</label>
+    </fieldset>
+  </section>
+
+  <main class="layout">
+    <section class="card stage" id="stage" aria-label="Photo">
+      <div class="drop" id="drop">
+        <canvas id="canvas" role="img" aria-label="Shelf photo with detected gaps"></canvas>
+        <div class="empty-state" id="empty">Drop a shelf photo here, upload one, or pick a validation photo below.</div>
+      </div>
+      <div class="stage-bar">
+        <ul class="legend" aria-label="Legend">
+          <li><span class="key pred"></span>Gap found by the model</li>
+          <li><span class="key truth"></span>Labelled gap (validation photos)</li>
+          <li><span class="key tile"></span>Tile counted as empty</li>
+        </ul>
+        <div class="actions">
+          <label class="button">Upload photo <input type="file" id="file" accept="image/jpeg,image/png" hidden></label>
+          <button id="compare-btn" type="button">Compare all models on this photo</button>
+        </div>
+      </div>
+      <p class="caption" id="caption" role="status"></p>
+    </section>
+
+    <aside class="side">
+      <div class="card">
+        <div class="label">Empty shelf share</div>
+        <div class="hero-value" id="share">–</div>
+        <div class="meter" aria-hidden="true">
+          <div class="meter-fill" id="meter-fill"></div>
+          <div class="meter-mark" id="meter-mark"></div>
+        </div>
+        <div class="meter-scale"><span>0%</span><span id="mark-label">alert at 15%</span><span>50%</span></div>
+        <div class="status" id="status"></div>
+      </div>
+
+      <div class="kpis">
+        <div class="card"><div class="label">Gaps found</div><div class="value" id="gaps">–</div>
+          <div class="note" id="gaps-note"></div></div>
+        <div class="card"><div class="label">Labelled empty share</div><div class="value" id="truth-share">–</div>
+          <div class="note" id="truth-note"></div></div>
+        <div class="card"><div class="label">Tile F1 on this photo</div><div class="value" id="img-f1">–</div>
+          <div class="note" id="f1-note"></div></div>
+        <div class="card"><div class="label">Time per photo</div><div class="value" id="ms">–</div>
+          <div class="note" id="device"></div></div>
+      </div>
+
+      <details class="card how" open>
+        <summary>How the numbers are made</summary>
+        <ol>
+          <li>The detector draws a box around every empty stretch of shelf it is at least as confident about as the slider says.</li>
+          <li>The photo is cut into a 13 × 13 grid. A tile counts as empty when more than half of it lies inside a box.</li>
+          <li>The empty share is the share of empty tiles. At or above the alert level, the shelf is flagged for restocking.</li>
+        </ol>
+      </details>
+
+      <figure class="card chart">
+        <figcaption>
+          <div class="chart-title">Models on the validation split</div>
+          <div class="chart-sub">mAP50-95 on 154 validation photos; higher means tighter boxes. The model in use is highlighted.</div>
+        </figcaption>
+        <div id="chart"></div>
+        <button class="link" id="table-toggle" type="button" aria-expanded="false">Show table</button>
+        <div id="table" class="table-wrap" hidden></div>
+      </figure>
+    </aside>
+  </main>
+
+  <section class="card section" id="compare" hidden>
+    <h2>All models on this photo</h2>
+    <p class="muted">Each model at the confidence tuned for it on the validation split. Click one to use it.</p>
+    <div class="grid" id="compare-grid"></div>
+    <div id="compare-table"></div>
+  </section>
+
+  <section class="card section" aria-labelledby="cmp-title">
+    <div class="section-head">
+      <h2 id="cmp-title">Which model is better, and by how much</h2>
+      <p class="muted">Validation split only: test and shift-lab stay unseen until the final evaluation.</p>
+    </div>
+    <p class="muted" id="no-comparison" hidden>No comparison yet. Run: python -m barcode.modeling.detectors compare</p>
+    <div class="matrices" id="matrices">
+      <div>
+        <h3>Every metric, every model</h3>
+        <div id="metrics-matrix"></div>
+      </div>
+      <div>
+        <h3>Head to head: mAP50-95 difference</h3>
+        <div id="h2h-matrix"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="card section">
+    <h2>Validation photos <span class="muted" id="sample-count"></span></h2>
+    <p class="muted">Test and shift-lab photos are not offered here: they stay unseen until the final evaluation.</p>
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <div class="tooltip" id="tip" hidden></div>
+</div>
+<script src="assets/js/main.js" type="module"></script>
+</body>
+</html>

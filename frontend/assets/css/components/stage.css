@@ -1,0 +1,24 @@
+/* The photo with its overlays, the legend and the upload / compare actions. */
+
+.stage { position: relative; }
+.drop { position: relative; display: grid; place-items: center; min-height: 360px;
+        border-radius: 8px; background: var(--page); overflow: hidden; }
+.drop.dragging { outline: 2px dashed var(--text-secondary); outline-offset: -6px; }
+#canvas { display: block; }
+.busy #canvas { opacity: 0.45; transition: opacity 0.15s; }
+.empty-state { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px;
+               text-align: center; color: var(--text-muted); }
+.stage-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+             gap: 10px; margin-top: 12px; }
+.actions { display: flex; gap: 8px; }
+.caption { margin-top: 8px; color: var(--text-secondary); font-size: 13px; }
+.caption.error { color: var(--text-primary); }
+.caption.error::before { content: "⚠ "; color: var(--critical); }
+
+.legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px;
+          color: var(--text-secondary); font-size: 13px; }
+.legend li { display: inline-flex; align-items: center; gap: 6px; }
+.key { width: 18px; height: 12px; border-radius: 2px; display: inline-block; }
+.key.pred { border: 2px solid var(--pred); }
+.key.truth { border: 2px dashed var(--truth); }
+.key.tile { background: var(--pred); opacity: 0.38; }

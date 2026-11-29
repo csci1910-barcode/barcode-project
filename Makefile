@@ -75,6 +75,43 @@ checkpoint:
 		--out-name checkpoint_baselines_val
 
 
+## RF-DETR training environment .venv-rfdetr (rfdetr[train] brings OpenCV 5, which baselines.py cannot use)
+.PHONY: rfdetr-env
+rfdetr-env:
+	python3.10 -m venv .venv-rfdetr
+	.venv-rfdetr/bin/pip install "rfdetr[train]==1.12.1" "torch==2.14.1" "torchvision==0.29.2" \
+		-e . loguru typer python-dotenv
+
+
+## Train the three new detectors on split v2, one GPU job at a time (needs `make rfdetr-env`)
+.PHONY: train-models
+train-models:
+	$(PYTHON_INTERPRETER) -m barcode.modeling.detectors train yolo11m
+	.venv-rfdetr/bin/python -m barcode.modeling.train_rfdetr small
+	$(PYTHON_INTERPRETER) -m barcode.modeling.detectors train rtdetr-l
+
+
+## Download the RF-DETR Small weights (122 MB, over GitHub's file limit) from the GitHub release
+RFDETR_WEIGHTS = runs/detect/rfdetr-small-v2/checkpoint_best_total.pth
+.PHONY: weights
+weights:
+	curl -L --fail -o $(RFDETR_WEIGHTS).part \
+		https://github.com/csci1910-barcode/barcode-project/releases/download/weights-v1/checkpoint_best_total.pth
+	mv $(RFDETR_WEIGHTS).part $(RFDETR_WEIGHTS)
+
+
+## Score every trained detector on the validation split -> reports/deep_models_val*.csv
+.PHONY: compare-models
+compare-models:
+	$(PYTHON_INTERPRETER) -m barcode.modeling.detectors compare
+
+
+## Local web demo of the detectors, at http://127.0.0.1:8000
+.PHONY: app
+app:
+	$(PYTHON_INTERPRETER) -m barcode.app.server
+
+
 #################################################################################
 # Self Documenting Commands                                                     #
 #################################################################################

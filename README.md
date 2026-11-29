@@ -51,6 +51,31 @@ Run from a fresh clone by: **TODO (teammate's name, date, any difference from th
 - **Every run:** [experiments/README.md](experiments/README.md).
 - **Plan for the next weeks (one page):** [docs/checkpoint.md](docs/checkpoint.md).
 
+## New deep models (2026-11-28)
+
+Three COCO-pretrained detectors trained on split v2 (one seed each) and compared with the YOLO11n pilots by one scorer on the **validation** split (154 photos); test and shift-lab stay untouched. Details, setup and caveats: [docs/deep-models.md](docs/deep-models.md).
+
+| Validation, split v2 (154 photos) | Family | mAP50-95 | mAP50 | Tile F1 | Empty-share error | ms / photo (M4 Pro GPU) |
+|---|---|---|---|---|---|---|
+| **RF-DETR Small, best model** | transformer, DINOv2 backbone | **0.734** | **0.944** | **0.917** | **0.017** | 22.6 |
+| YOLO11m | one-stage CNN | 0.725 | 0.931 | 0.908 | 0.019 | 20.8 |
+| YOLO11n fine-tuned (E3, split v1) | one-stage CNN | 0.714 | 0.933 | 0.906 | 0.018 | 6.8 |
+| RT-DETR-L | transformer, CNN backbone | 0.695 | 0.921 | 0.896 | 0.021 | 32.1 |
+| YOLO11n pilot (E1, split v1) | one-stage CNN | 0.680 | 0.911 | 0.878 | 0.025 | 6.6 |
+
+RF-DETR Small beats our best YOLO11n by +0.020 mAP50-95 (paired bootstrap 95% CI +0.002 to +0.038). Against the size-matched YOLO11m, its +0.009 (CI −0.006 to +0.026) is a tie within noise.
+
+## Demo: a local website
+
+```bash
+make weights    # once: the RF-DETR weights (122 MB) are too big for git, so they come from the GitHub release
+make app        # then open http://127.0.0.1:8000  (python -m barcode.app.server; add --cpu while a training runs)
+```
+
+Pick a validation photo or drop in your own shelf photo. Any trained model draws the gaps it finds, the share of the shelf that is empty, and a restock alert. Two matrices compare every model, metric by metric and head to head. Everything runs on this computer: no accounts, nothing uploaded. The page is plain HTML/CSS/JS in `frontend/`, served by `barcode/app/server.py`.
+
+![Demo: RF-DETR Small on a validation photo, the stat tiles and the model matrices](reports/figures/demo/demo-light.jpg)
+
 ## Results
 
 Task: detect `gap` (empty shelf space) boxes. The table below is on the **test** split (174 images, grouped so no photo appears in two splits).
@@ -140,6 +165,23 @@ python -m barcode.modeling.baselines --split test --weights runs/detect/finetune
 
 The first command writes `reports/baselines_tiles_val.csv` (Naive Bayes, logistic regression, decision tree, random forest, SVM and the baseline YOLO11n).
 
+### 6. The new deep models (YOLO11m, RF-DETR Small, RT-DETR-L)
+
+```bash
+make rfdetr-env       # once: .venv-rfdetr for RF-DETR training (rfdetr[train] needs OpenCV 5, baselines.py needs < 5)
+make train-models     # one GPU job at a time: ~3.7 h + ~4.3 h + ~4 h on an M4 Pro
+make compare-models   # every run in runs/detect on validation -> reports/deep_models_val*.csv
+```
+
+Run `compare-models` with nothing else on the GPU, because it times every model. `python -m barcode.modeling.detectors check-map` shows that its scorer reproduces Ultralytics `val()`.
+
+### 7. The demo
+
+`make app`, then open http://127.0.0.1:8000.
+
+Run `make weights` once first: the RF-DETR weights (122 MB) are over GitHub's file limit, so they live in the
+repo's `weights-v1` release. Without them the demo shows the other four models.
+
 ## Project Organization
 
 ```
@@ -153,6 +195,10 @@ The first command writes `reports/baselines_tiles_val.csv` (Naive Bayes, logisti
 │   └── raw            <- The original, immutable data dump.
 │
 ├── docs               <- A default mkdocs project; see www.mkdocs.org for details
+│
+├── frontend           <- The demo page: plain HTML/CSS/JS, no build step (served by barcode/app/server.py)
+│   ├── index.html
+│   └── assets         <- css/ (tokens, layout, components) and js/ (main, api, components, utils)
 │
 ├── models             <- Trained and serialized models, model predictions, or model summaries
 │
@@ -183,8 +229,15 @@ The first command writes `reports/baselines_tiles_val.csv` (Naive Bayes, logisti
     │
     ├── features.py             <- Code to create features for modeling
     │
+    ├── app
+    │   └── server.py           <- Local demo server (FastAPI): models, predictions, comparison
+    │
     ├── modeling                
     │   ├── __init__.py 
+    │   ├── baselines.py        <- Classical tile baselines and the tile metrics
+    │   ├── detectors.py        <- Train YOLO11m / RT-DETR-L; one scorer for every detector
+    │   ├── finetune_yolo11n.py <- E3 fine-tune and its schedule
+    │   ├── train_rfdetr.py     <- RF-DETR training (runs in .venv-rfdetr)
     │   ├── predict.py          <- Code to run model inference with trained models          
     │   └── train.py            <- Code to train models
     │

@@ -1,0 +1,14 @@
+/* Page layout: header, the one row of controls that scopes everything below it, the photo on
+   the left with the numbers on the right, then full-width sections. */
+
+.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
+       max-width: 1320px; margin: 0 auto 16px; }
+
+.layout { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 380px;
+          gap: 16px; align-items: start; }
+@media (max-width: 1000px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+.side { display: grid; gap: 12px; }
+
+.section { max-width: 1320px; margin: 16px auto 0; }
+.section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
+                gap: 6px 16px; }

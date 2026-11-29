@@ -56,6 +56,15 @@ def pick_device() -> str:
     return "cpu"
 
 
+def load_detector(weights: Path):
+    """YOLO or RT-DETR, whichever the checkpoint holds (RT-DETR needs its own trainer and
+    predictor: no NMS, a different loss)."""
+    from ultralytics import RTDETR, YOLO
+
+    model = YOLO(str(weights))
+    return RTDETR(str(weights)) if "RTDETR" in type(model.model).__name__ else model
+
+
 @app.command()
 def train(
     weights: Path = BASELINE_WEIGHTS,
@@ -70,9 +79,7 @@ def train(
     close_mosaic: int = 10,
     run_compare: bool = typer.Option(True, "--compare/--no-compare"),
 ):
-    from ultralytics import YOLO
-
-    model = YOLO(str(weights))
+    model = load_detector(weights)
     model.train(
         data=str(data),
         epochs=epochs,
@@ -125,17 +132,16 @@ def tiles_at(preds, conf: float) -> np.ndarray:
     return np.concatenate([boxes_to_tiles(b[c >= conf]) for b, c in preds])
 
 
-def evaluate(label: str, weights: Path, data: Path, imgsz: int) -> list[dict]:
-    from ultralytics import YOLO
-
-    model = YOLO(str(weights))
+def evaluate(label: str, weights: Path, data: Path, imgsz: int,
+             splits: tuple[str, ...] = ("val", "test")) -> list[dict]:
+    model = load_detector(weights)
     # a separate instance for predict(): reusing the one val() has touched raises
     # "Inference tensors do not track version counter" on recent torch/ultralytics
-    pred_model = YOLO(str(weights))
+    pred_model = load_detector(weights)
     data_dir = data.parent
     device = pick_device()
     per_split, preds, truth = {}, {}, {}
-    for split in ("val", "test"):
+    for split in splits:
         m = model.val(data=str(data), split=split, imgsz=imgsz, conf=0.001, device=device,
                       plots=False, verbose=False, project=str(RUNS_DIR / "_compare"),
                       name=f"{label}-{split}", exist_ok=True).box
@@ -153,7 +159,7 @@ def evaluate(label: str, weights: Path, data: Path, imgsz: int) -> list[dict]:
     logger.info(f"{label}: tile-F1 tuned conf (val) = {best_conf}")
 
     rows = []
-    for split in ("val", "test"):
+    for split in splits:
         n = per_split[split]["n_imgs"]
         row = {"model": label, "split": split, **{k: v for k, v in per_split[split].items()
                                                   if k != "n_imgs"}}

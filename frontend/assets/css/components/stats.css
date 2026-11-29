@@ -1,0 +1,28 @@
+/* Stat tiles: the empty share (hero figure + meter against the alert level), the restock
+   status and the smaller numbers. */
+
+.label { color: var(--text-secondary); font-size: 13px; }
+.hero-value { font-size: 52px; font-weight: 600; line-height: 1.1; margin: 4px 0 10px; }
+.value { font-size: 24px; font-weight: 600; margin-top: 2px; }
+.note { color: var(--text-muted); font-size: 12px; margin-top: 2px; }
+.kpis { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.kpis .card { padding: 12px 14px; }
+
+.meter { position: relative; height: 10px; border-radius: 5px; overflow: visible;
+         background: color-mix(in srgb, var(--pred) 18%, var(--surface-1)); }
+.meter-fill { position: absolute; inset: 0 auto 0 0; border-radius: 5px; background: var(--pred);
+              width: 0; transition: width 0.2s; }
+.meter-mark { position: absolute; top: -4px; bottom: -4px; width: 2px; background: var(--text-primary);
+              transform: translateX(-1px); }
+.meter-scale { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-muted);
+               margin-top: 6px; font-variant-numeric: tabular-nums; }
+.status { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-weight: 600; }
+.status .icon { width: 22px; height: 22px; border-radius: 50%; display: grid; place-items: center;
+                color: #fff; font-size: 13px; }
+.status.good .icon { background: var(--good); }
+.status.critical .icon { background: var(--critical); }
+.status .why { font-weight: 400; color: var(--text-secondary); font-size: 13px; }
+
+.how { color: var(--text-secondary); font-size: 13px; }
+.how summary { cursor: pointer; color: var(--text-primary); font-weight: 600; }
+.how ol { margin: 8px 0 0; padding-left: 18px; display: grid; gap: 4px; }

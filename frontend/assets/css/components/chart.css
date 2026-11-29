@@ -1,0 +1,13 @@
+/* Model chart: emphasis form, the model in use in the prediction colour, the rest gray. */
+
+.chart { margin: 0; }
+.chart figcaption { margin-bottom: 8px; }
+.chart-title { font-weight: 600; }
+.chart-sub { color: var(--text-secondary); font-size: 12px; }
+#chart svg { display: block; overflow: visible; }
+#chart text { font: 12px system-ui, -apple-system, "Segoe UI", sans-serif; }
+.tick { fill: var(--text-muted); font-variant-numeric: tabular-nums; }
+.bar-hit { cursor: pointer; outline: none; }
+.bar-hit:hover + .bar, .bar-hit:focus-visible + .bar { filter: brightness(1.08); }
+.bar-hit:focus-visible { stroke: var(--text-primary); stroke-width: 2px; }
+.chart-empty { color: var(--text-muted); font-size: 13px; padding: 8px 0; }

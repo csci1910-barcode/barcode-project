@@ -68,11 +68,16 @@ def boxes_to_tiles(boxes_xyxyn: np.ndarray) -> np.ndarray:
     return (cover > COVER).ravel()
 
 
-def true_tiles(img: Path) -> np.ndarray:
+def true_boxes(img: Path) -> np.ndarray:
+    """Labelled gap boxes of an image as normalised xyxy."""
     lp = label_path(img)
     rows = np.loadtxt(lp, ndmin=2) if lp.exists() and lp.stat().st_size else np.zeros((0, 5))
     cx, cy, w, h = rows[:, 1], rows[:, 2], rows[:, 3], rows[:, 4]
-    return boxes_to_tiles(np.stack([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], axis=1))
+    return np.stack([cx - w / 2, cy - h / 2, cx + w / 2, cy + h / 2], axis=1)
+
+
+def true_tiles(img: Path) -> np.ndarray:
+    return boxes_to_tiles(true_boxes(img))
 
 
 def tile_stats(arr: np.ndarray) -> np.ndarray:

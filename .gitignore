@@ -6,6 +6,20 @@
 /data/raw/SKU-110K/labels/
 # label caches Ultralytics writes next to the labels (machine-specific paths)
 /data/**/*.cache
+# COCO-pretrained weights, downloaded by barcode.modeling.detectors
+/models/pretrained/
+# RF-DETR's resumable Lightning checkpoints (486 MB each); the model is checkpoint_best_total.pth
+/runs/detect/*/*.ckpt
+# RF-DETR weights (122 MB each): over GitHub's 100 MB file limit, shared outside git (docs/deep-models.md)
+/runs/detect/*/*.pth
+/runs/detect/*/*.pth.part
+# last-epoch weights of the split v2 runs: only needed to resume training (best.pt is committed)
+/runs/detect/*-v2/weights/last.pt
+# prediction cache of `detectors compare`, rebuilt on the next run
+/runs/detect/_compare/
+# local training-queue and memory logs
+/runs/memory-log.csv
+/runs/train-queue.status
 
 # Mac OS-specific storage files
 .DS_Store
@@ -153,6 +167,7 @@ celerybeat.pid
 # Environments
 .env
 .venv
+.venv-rfdetr
 env/
 venv/
 ENV/
