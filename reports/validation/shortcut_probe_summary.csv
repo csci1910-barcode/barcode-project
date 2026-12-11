@@ -1,0 +1,13 @@
+,,shelves,shelves,shelves_with_false_box,shelves_with_false_box,false_boxes,false_boxes
+format,,as saved,like gap photos,as saved,like gap photos,as saved,like gap photos
+set,model,,,,,,
+train (seen),RF-DETR Small,40,40,1,1,1,1
+train (seen),RT-DETR-L,40,40,1,2,1,2
+train (seen),YOLO11m,40,40,1,7,1,9
+train (seen),YOLO11n (10 ep),40,40,0,1,0,2
+train (seen),YOLO11n fine-tuned,40,40,1,7,1,9
+validation (unseen),RF-DETR Small,8,8,0,1,0,1
+validation (unseen),RT-DETR-L,8,8,0,1,0,2
+validation (unseen),YOLO11m,8,8,1,1,1,1
+validation (unseen),YOLO11n (10 ep),8,8,0,0,0,0
+validation (unseen),YOLO11n fine-tuned,8,8,0,0,0,0
