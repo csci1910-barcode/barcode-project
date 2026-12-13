@@ -45,13 +45,15 @@ def main(
     batch: int = 4,
     grad_accum: int = 4,
     name: str = "",
+    seed: int = typer.Option(0, help="0 is the original run; extra seeds go to rfdetr-<variant>-s<seed>-v2"),
 ):
     import rfdetr
     import torch
 
     model = {"nano": rfdetr.RFDETRNano, "small": rfdetr.RFDETRSmall,
              "medium": rfdetr.RFDETRMedium, "base": rfdetr.RFDETRBase}[variant]()
-    out = RUNS_DIR / (name or f"rfdetr-{variant}-v2")
+    default = f"rfdetr-{variant}-v2" if seed == 0 else f"rfdetr-{variant}-s{seed}-v2"
+    out = RUNS_DIR / (name or default)
     model.train(
         dataset_dir=str(PROCESSED_DATA_DIR / "retail-gap"),
         output_dir=str(out),
@@ -63,7 +65,7 @@ def main(
         warmup_epochs=1,
         early_stopping=True,
         early_stopping_patience=patience,
-        seed=0,
+        seed=seed,
         device="mps" if torch.backends.mps.is_available() else "cpu",
         run_test=False,  # test stays unseen until the end
         tensorboard=False,

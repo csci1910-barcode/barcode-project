@@ -287,13 +287,15 @@ def pairs(rows: pd.DataFrame, per_image: pd.DataFrame, stats: dict) -> pd.DataFr
 
 
 @app.command()
-def train(model: str, epochs: int = 50, name: str = ""):
+def train(model: str, epochs: int = 50, name: str = "", seed: int = 0, batch: int = 16):
+    """Seed 0 is the original run (<model>-v2); extra seeds go to <model>-s<seed>-v2."""
     from ultralytics.utils.downloads import attempt_download_asset
 
     PRETRAINED_DIR.mkdir(parents=True, exist_ok=True)
     weights = Path(attempt_download_asset(str(PRETRAINED_DIR / f"{model}.pt")))
-    train_e3(weights=weights, data=DATA_YAML, name=name or f"{model}-v2", epochs=epochs,
-             lr0=LR0.get(model, 1e-3), run_compare=False)
+    default = f"{model}-v2" if seed == 0 else f"{model}-s{seed}-v2"
+    train_e3(weights=weights, data=DATA_YAML, name=name or default, epochs=epochs,
+             lr0=LR0.get(model, 1e-3), seed=seed, batch=batch, run_compare=False)
 
 
 @app.command()
