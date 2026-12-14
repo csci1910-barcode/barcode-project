@@ -77,6 +77,8 @@ def train(
     lr0: float = 0.001,
     lrf: float = 0.05,
     close_mosaic: int = 10,
+    mosaic: float = 1.0,
+    seed: int = SEED,
     run_compare: bool = typer.Option(True, "--compare/--no-compare"),
 ):
     model = load_detector(weights)
@@ -89,7 +91,7 @@ def train(
         device=pick_device(),
         project=str(RUNS_DIR),
         name=name,
-        seed=SEED,
+        seed=seed,
         deterministic=True,
         # optimisation: gentle fine-tune from an already-trained detector
         optimizer="AdamW",
@@ -107,7 +109,7 @@ def train(
         hsv_h=0.015,
         hsv_s=0.5,
         hsv_v=0.4,
-        mosaic=1.0,
+        mosaic=mosaic,
         close_mosaic=close_mosaic,
         mixup=0.0,
         plots=True,

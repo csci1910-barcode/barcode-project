@@ -1,0 +1,1737 @@
+model,image,target,order,k,rel_conf
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,8,0.697319746017456
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,16,0.9938817620277405
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,32,1.0038609504699707
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,4,0.9955359697341919
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,8,1.0044074058532715
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,16,1.0046217441558838
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,32,1.005503535270691
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,8,0.9498140215873718
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,16,0.9474714994430542
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,32,1.0033817291259766
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,2,0.5195651650428772
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,4,0.9600188732147217
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,8,0.9931228756904602
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,16,0.9929763674736023
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,32,0.9996674656867981
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,4,0.9656242728233337
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,8,0.9963355660438538
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,16,0.998668909072876
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,32,1.0011199712753296
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,2,0.5913987755775452
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,4,0.06042315065860748
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,8,0.8274996280670166
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,16,0.9817893505096436
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,32,0.9923286437988281
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,4,0.7750085592269897
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,8,0.8767113089561462
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,16,0.9403513669967651
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,32,0.9547086358070374
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,8,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,16,0.9802744388580322
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,32,0.9954295754432678
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,4,0.06811568886041641
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,8,0.7676194310188293
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,16,0.9217532873153687
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,32,0.9543946385383606
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,4,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,8,0.5789566040039062
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,16,0.9645547270774841
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,32,0.98616623878479
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,8,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,16,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,32,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,4,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,8,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,16,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,32,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,8,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,16,0.9952515363693237
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,32,0.9993695020675659
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,4,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,8,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,16,0.9946268200874329
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,32,1.003582239151001
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,4,0.9396241903305054
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,8,0.9903908967971802
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,16,1.001853346824646
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,32,1.0087391138076782
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,8,0.9381979703903198
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,16,0.9839516282081604
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,32,0.9918224811553955
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,4,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,8,0.8929378390312195
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,16,0.9926794767379761
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,32,1.0050681829452515
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,8,0.9684576988220215
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,16,0.9831842184066772
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,32,0.986255943775177
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,4,0.9715963006019592
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,8,1.0013090372085571
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,16,0.9929962158203125
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,32,0.9765589237213135
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,4,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,8,0.9861219525337219
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,16,0.9908041954040527
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,32,0.988884449005127
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,32,0.9805929660797119
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,32,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,32,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,8,0.9820159673690796
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,16,1.0003973245620728
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,32,1.0062594413757324
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,4,0.9210924506187439
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,8,0.9991539120674133
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,16,0.9976310729980469
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,32,1.0071182250976562
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,4,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,8,0.9778085947036743
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,16,0.97841876745224
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,32,1.0051634311676025
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,8,0.956187903881073
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,16,1.008434772491455
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,32,1.0074819326400757
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,4,0.398193895816803
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,8,0.9475547671318054
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,16,0.9939871430397034
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,32,0.9992890357971191
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,32,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,4,0.9336628317832947
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,8,0.9936927556991577
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,16,0.9997320771217346
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,32,1.0078020095825195
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,0,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,1,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,2,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,4,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,8,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,16,0.0
+YOLO11n fine-tuned,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,32,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,0,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,1,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,2,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,4,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,8,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,16,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,32,0.9918818473815918
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,0,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,1,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,2,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,4,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,8,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,16,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,32,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,0,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,1,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,2,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,4,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,8,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,16,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,32,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,0,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,1,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,2,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,4,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,8,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,16,0.0
+YOLO11n fine-tuned,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,32,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,0,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,1,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,2,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,4,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,8,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,16,0.9998279809951782
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,32,1.0019915103912354
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,0,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,1,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,2,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,4,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,8,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,16,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,32,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,0,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,1,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,2,0.9366846084594727
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,4,0.9970638751983643
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,8,1.0124719142913818
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,16,1.0118807554244995
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,32,1.01060152053833
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,0,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,1,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,2,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,4,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,8,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,16,0.0
+YOLO11m,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,32,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,4,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,8,0.9741362929344177
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,16,0.9966256022453308
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,32,0.999322772026062
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,4,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,8,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,16,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,32,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,4,0.8627610206604004
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,8,0.9955422282218933
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,16,0.9936964511871338
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,32,1.0028280019760132
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,4,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,8,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,16,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,32,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,4,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,8,0.9819232225418091
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,16,0.9967212080955505
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,32,1.0067017078399658
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,0,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,1,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,2,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,4,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,8,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,16,0.0
+YOLO11m,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,32,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,0,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,1,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,2,0.38200029730796814
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,4,1.0250277519226074
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,8,1.0194764137268066
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,16,1.0163094997406006
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,32,1.0221214294433594
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,0,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,1,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,2,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,4,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,8,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,16,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,32,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,0,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,1,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,2,0.2155328392982483
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,4,0.0168965645134449
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,8,0.7015395164489746
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,16,0.9164810180664062
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,32,1.0322669744491577
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,0,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,1,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,2,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,4,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,8,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,16,0.0
+YOLO11m,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,32,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,4,0.9694048762321472
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,8,0.9885725378990173
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,16,0.9994422793388367
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,32,1.0027533769607544
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,4,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,8,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,16,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,32,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,4,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,8,0.882440984249115
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,16,0.9790555834770203
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,32,0.9994384050369263
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,4,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,8,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,16,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,32,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,4,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,8,0.9593082070350647
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,16,0.9781652092933655
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,32,0.9816554188728333
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,0,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,1,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,2,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,4,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,8,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,16,0.0
+YOLO11m,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,32,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,0,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,1,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,2,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,4,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,8,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,16,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,32,1.0117226839065552
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,0,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,1,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,2,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,4,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,8,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,16,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,32,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,0,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,1,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,2,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,4,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,8,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,16,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,32,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,0,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,1,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,2,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,4,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,8,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,16,0.0
+YOLO11m,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,32,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,4,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,8,0.9846879243850708
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,16,1.0131568908691406
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,32,1.0150123834609985
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,4,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,8,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,16,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,32,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,4,0.8103885650634766
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,8,0.9637936949729919
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,16,1.0029041767120361
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,32,0.9991128444671631
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,4,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,8,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,16,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,32,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,4,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,8,0.8322375416755676
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,16,0.06456267833709717
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,32,0.8941437005996704
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,0,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,1,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,2,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,4,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,8,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,16,0.0
+YOLO11m,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,32,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,0,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,1,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,2,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,4,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,8,0.8387908935546875
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,16,0.9996504187583923
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,32,1.0035797357559204
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,0,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,1,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,2,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,4,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,8,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,16,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,32,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,0,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,1,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,2,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,4,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,8,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,16,1.00287663936615
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,32,1.0026683807373047
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,0,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,1,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,2,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,4,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,8,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,16,0.0
+YOLO11m,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,32,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,4,0.959423840045929
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,8,0.9945665597915649
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,16,1.003413438796997
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,32,1.0074050426483154
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,4,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,8,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,16,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,32,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,4,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,8,0.9839884042739868
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,16,1.0086411237716675
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,32,1.0093889236450195
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,4,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,8,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,16,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,32,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,4,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,8,0.9996049404144287
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,16,1.00681734085083
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,32,1.0080742835998535
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,0,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,1,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,2,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,4,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,8,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,16,0.0
+YOLO11m,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,32,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,32,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,32,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,32,0.7310253977775574
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,32,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,32,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,0,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,1,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,2,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,4,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,8,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,16,0.0
+YOLO11m,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,32,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,4,0.9826382398605347
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,8,0.8766124248504639
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,16,1.001842975616455
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,32,1.0026185512542725
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,4,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,8,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,16,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,32,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,4,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,8,0.9984170794487
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,16,1.0040712356567383
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,32,1.005995273590088
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,4,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,8,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,16,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,32,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,4,0.40048110485076904
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,8,0.9554505944252014
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,16,0.9909575581550598
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,32,1.0073803663253784
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,0,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,1,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,2,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,4,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,8,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,16,0.0
+YOLO11m,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,32,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,8,0.980914294719696
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,16,0.9807634949684143
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,32,0.9988393187522888
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,8,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,16,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,32,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,8,0.9929386973381042
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,16,0.998044490814209
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,32,1.0087288618087769
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,8,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,16,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,32,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,8,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,16,1.0055761337280273
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,32,1.0093196630477905
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,0,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,1,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,2,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,4,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,8,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,16,0.0
+YOLO11m,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,32,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,0,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,1,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,2,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,4,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,8,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,16,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,32,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,0,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,1,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,2,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,4,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,8,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,16,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,32,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,0,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,1,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,2,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,4,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,8,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,16,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,32,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,0,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,1,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,2,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,4,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,8,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,16,0.0
+YOLO11m,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,32,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,4,0.021667417138814926
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,8,0.27991431951522827
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,16,0.96153324842453
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,32,0.9830514788627625
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,0,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,1,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,2,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,4,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,8,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,16,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,32,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,4,0.03887490555644035
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,8,0.018762165680527687
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,16,0.8796765208244324
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,32,0.9985994696617126
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,0,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,1,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,2,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,4,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,8,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,16,0.0
+RT-DETR-L,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,32,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,2,0.0451781190931797
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,4,0.015230723656713963
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,8,0.9098716974258423
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,16,0.9826081991195679
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,32,0.989622950553894
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,2,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,4,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,8,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,16,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,32,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,8,0.6349599361419678
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,16,0.9760798215866089
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,32,0.9865047335624695
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,2,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,4,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,8,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,16,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,32,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,2,0.9414941072463989
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,4,0.958889901638031
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,8,0.9527091383934021
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,16,0.968499481678009
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,32,0.9924726486206055
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,0,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,1,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,2,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,4,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,8,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,16,0.0
+RT-DETR-L,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,32,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,2,0.5426933765411377
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,4,0.46062028408050537
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,8,0.9728866219520569
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,16,0.9978644251823425
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,32,0.982013463973999
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,2,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,4,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,8,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,16,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,32,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,2,0.39265018701553345
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,4,0.64246666431427
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,8,0.9658328890800476
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,16,1.0201849937438965
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,32,1.0189199447631836
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,2,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,4,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,8,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,16,0.01816449873149395
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,32,0.16779351234436035
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,2,0.14958250522613525
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,4,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,8,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,16,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,most important first,32,0.03211011365056038
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,0,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,1,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,2,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,4,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,8,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,16,0.0
+RT-DETR-L,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,2,random order,32,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,4,0.05460935831069946
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,8,0.5294560790061951
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,16,0.8751758337020874
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,32,0.971872091293335
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,4,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,8,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,16,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,32,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,8,0.4009080231189728
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,16,0.1032860055565834
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,32,0.9575230479240417
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,4,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,8,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,16,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,32,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,4,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,8,0.416810005903244
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,16,0.4556390345096588
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,most important first,32,0.9610099792480469
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,0,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,1,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,2,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,4,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,8,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,16,0.0
+RT-DETR-L,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,2,random order,32,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,8,0.013746229000389576
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,16,0.014430388808250427
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,32,1.0063605308532715
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,0,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,1,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,2,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,4,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,8,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,16,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,32,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,8,0.017015045508742332
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,16,0.9637941718101501
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,32,0.9990156888961792
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,0,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,1,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,2,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,4,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,8,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,16,0.0
+RT-DETR-L,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,32,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,8,0.011582977138459682
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,16,0.9915226101875305
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,32,1.004981517791748
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,4,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,8,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,16,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,32,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,8,0.888888955116272
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,16,0.970028281211853
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,32,0.7302006483078003
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,4,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,8,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,16,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,32,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,4,0.5290382504463196
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,8,0.9991322159767151
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,16,0.9818149209022522
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,32,0.9947529435157776
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,0,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,1,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,2,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,4,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,8,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,16,0.0
+RT-DETR-L,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,32,0.016162671148777008
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,4,0.03157712519168854
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,8,0.025345712900161743
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,16,0.9914172291755676
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,32,0.994231104850769
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,8,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,16,0.9569012522697449
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,32,0.9994204044342041
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,32,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,2,0.018466781824827194
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,8,0.9787980914115906
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,16,0.9884445667266846
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,32,0.9908246397972107
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,2,0.026763126254081726
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,4,0.8406943678855896
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,8,0.9932639002799988
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,16,0.9909676909446716
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,32,1.0016015768051147
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,32,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,2,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,4,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,8,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,16,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,32,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,0,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,1,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,2,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,4,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,8,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,16,0.0
+RT-DETR-L,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,32,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,16,0.9625794887542725
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,32,0.9912787675857544
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,16,0.013571077957749367
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,32,0.8365750312805176
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,32,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,16,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,32,0.03825549781322479
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,0,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,1,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,2,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,4,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,8,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,16,0.0
+RT-DETR-L,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,32,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,4,0.11027374118566513
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,8,0.9876295924186707
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,16,0.9947933554649353
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,32,1.0008150339126587
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,8,0.9866315126419067
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,16,1.0032347440719604
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,32,1.0088074207305908
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,32,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,4,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,8,0.9646751284599304
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,16,1.0105445384979248
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,32,1.0125513076782227
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,0,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,1,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,2,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,4,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,8,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,16,0.0
+RT-DETR-L,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,32,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,8,0.9442311525344849
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,16,0.9921463131904602
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,32,1.0005266666412354
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,8,0.012484388425946236
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,16,0.9907358288764954
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,32,0.997637152671814
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,32,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,2,0.04859325289726257
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,4,0.6343763470649719
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,8,0.9902303218841553
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,16,1.0111918449401855
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,32,1.0116205215454102
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,0,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,1,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,2,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,4,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,8,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,16,0.0
+RT-DETR-L,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,32,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,0,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,1,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,2,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,4,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,8,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,16,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,32,0.38716018199920654
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,0,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,1,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,2,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,4,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,8,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,16,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,32,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,0,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,1,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,2,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,4,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,8,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,16,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,32,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,0,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,1,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,2,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,4,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,8,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,16,0.0
+RT-DETR-L,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,32,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,4,0.03639798238873482
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,8,0.6241109371185303
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,16,0.9123843312263489
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,most important first,32,0.960523247718811
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,0,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,1,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,2,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,4,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,8,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,16,0.0182317066937685
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,0,random order,32,0.027504585683345795
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,2,0.14097660779953003
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,4,0.1718471497297287
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,8,0.21249641478061676
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,16,0.6095914244651794
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,most important first,32,0.9590954184532166
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,0,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,1,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,2,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,4,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,8,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,16,0.0
+RF-DETR Small,DSC02431_jpg.rf.522606f5258e669c1038c76f93b6cf2b.jpg,1,random order,32,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,4,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,8,0.7786155939102173
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,16,0.4332772195339203
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,most important first,32,0.6195127964019775
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,2,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,4,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,8,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,16,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,0,random order,32,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,4,0.025705797597765923
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,8,0.18228444457054138
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,16,0.9864784479141235
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,most important first,32,0.9940357804298401
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,2,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,4,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,8,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,16,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,1,random order,32,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,2,0.12297023832798004
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,4,0.03511351719498634
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,8,0.8242052793502808
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,16,0.8857566714286804
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,most important first,32,0.9359759092330933
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,0,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,1,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,2,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,4,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,8,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,16,0.0
+RF-DETR Small,DSC02643_jpg.rf.97d14af2f627d412092f627f3b4356c5.jpg,2,random order,32,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,2,0.10825470089912415
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,4,0.0402865968644619
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,8,0.03239835426211357
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,16,0.03391902521252632
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,most important first,32,0.04154553636908531
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,0,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,1,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,2,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,4,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,8,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,16,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,0,random order,32,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,2,0.022193407639861107
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,4,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,8,0.016289925202727318
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,16,0.07826056331396103
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,most important first,32,0.5701544284820557
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,0,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,1,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,2,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,4,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,8,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,16,0.0
+RF-DETR Small,DSC03636_jpg.rf.ccd305d978f0dd23a08372409d2b7850.jpg,1,random order,32,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,1,0.012235257774591446
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,4,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,8,0.17650596797466278
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,16,0.7253913283348083
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,most important first,32,0.6165847182273865
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,0,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,1,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,2,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,4,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,8,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,16,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,0,random order,32,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,4,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,8,0.02876930870115757
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,16,0.1394050270318985
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,most important first,32,0.7081263661384583
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,0,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,1,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,2,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,4,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,8,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,16,0.0
+RF-DETR Small,DSC04777_jpg.rf.4374ef2d10ee3455dd38e71d9b5989aa.jpg,1,random order,32,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,4,0.012800103984773159
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,8,0.0107156652957201
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,16,0.021217629313468933
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,most important first,32,0.9292783737182617
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,0,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,1,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,2,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,4,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,8,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,16,0.024411633610725403
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,0,random order,32,0.013963880017399788
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,4,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,8,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,16,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,most important first,32,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,0,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,1,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,2,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,4,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,8,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,16,0.0
+RF-DETR Small,DSC04877_jpg.rf.2041f82f396e820aa809ce14833dfd15.jpg,1,random order,32,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,2,0.010821961797773838
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,4,0.05028442293405533
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,8,0.30989477038383484
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,16,0.9245157241821289
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,most important first,32,0.9980350136756897
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,2,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,4,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,8,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,16,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,0,random order,32,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,4,0.017126260325312614
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,8,0.056742627173662186
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,16,0.7531144618988037
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,most important first,32,0.9738578796386719
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,2,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,4,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,8,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,16,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,1,random order,32,0.06151358783245087
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,2,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,4,0.06163151189684868
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,8,0.05159435421228409
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,16,0.509969174861908
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,most important first,32,0.8795192241668701
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,0,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,1,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,2,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,4,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,8,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,16,0.0
+RF-DETR Small,DSC04920_jpg.rf.2075564ab2abf80bc2bf8c819be131fb.jpg,2,random order,32,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,4,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,8,0.033350620418787
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,16,0.025652756914496422
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,most important first,32,0.9097725749015808
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,16,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,0,random order,32,0.08724886178970337
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,4,0.08287859708070755
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,8,0.4808514416217804
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,16,0.9694318771362305
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,most important first,32,0.9517939686775208
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,8,0.0
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,16,0.47314712405204773
+RF-DETR Small,DSC05132_jpg.rf.83f55e135d72f94e81b79b749aa0d3be.jpg,1,random order,32,0.015783822163939476
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,4,0.05629465728998184
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,8,0.3524700105190277
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,16,0.869152843952179
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,most important first,32,0.982912540435791
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,16,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,0,random order,32,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,4,0.03634496033191681
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,8,0.6854780316352844
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,16,0.9395474195480347
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,most important first,32,0.9870942831039429
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,8,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,16,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,1,random order,32,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,2,0.15723703801631927
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,4,0.13977649807929993
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,8,0.7303701639175415
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,16,0.9576026201248169
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,most important first,32,0.9799730181694031
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,0,0.0
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,1,0.0212178286164999
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,2,0.02760070376098156
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,4,0.02124253287911415
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,8,0.026455508545041084
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,16,0.043160330504179
+RF-DETR Small,DSC05215_jpg.rf.5aac094841d697b4fa96cd5206d53974.jpg,2,random order,32,0.03308264538645744
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,4,0.027504684403538704
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,8,0.17533189058303833
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,16,0.9721291661262512
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,most important first,32,0.8782225847244263
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,16,0.01157985720783472
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,0,random order,32,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,4,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,8,0.015131848864257336
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,16,0.518402636051178
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,most important first,32,0.7782164812088013
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,8,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,16,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,1,random order,32,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,4,0.024233395233750343
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,8,0.07921970635652542
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,16,0.05932221561670303
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,most important first,32,0.2634199261665344
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,0,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,1,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,2,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,4,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,8,0.0
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,16,0.05619094520807266
+RF-DETR Small,DSC05269_jpg.rf.0867ccfa40ace67f8ca2ce19f9906d7a.jpg,2,random order,32,0.07673560827970505
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,4,0.01562233455479145
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,8,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,16,0.025220096111297607
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,most important first,32,0.39037615060806274
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,16,0.013388783670961857
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,0,random order,32,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,4,0.025801170617341995
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,8,0.7837963700294495
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,16,0.9494186043739319
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,most important first,32,0.9923583269119263
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,8,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,16,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,1,random order,32,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,4,0.1974029541015625
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,8,0.4651713967323303
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,16,0.7940734624862671
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,most important first,32,0.9451938271522522
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,0,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,1,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,2,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,4,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,8,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,16,0.0
+RF-DETR Small,DSC05434_jpg.rf.bbbb54ffcd5f81e895f903750af0c5e8.jpg,2,random order,32,0.021473724395036697
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,4,0.530776858329773
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,8,0.5684294700622559
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,16,0.968920111656189
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,most important first,32,0.96415114402771
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,16,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,0,random order,32,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,4,0.021488601341843605
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,8,0.1625554859638214
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,16,0.820348858833313
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,most important first,32,0.9875015616416931
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,8,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,16,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,1,random order,32,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,4,0.04288013279438019
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,8,0.2685699164867401
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,16,0.28446507453918457
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,most important first,32,0.9914562702178955
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,0,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,1,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,2,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,4,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,8,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,16,0.0
+RF-DETR Small,DSC05450_jpg.rf.beed80ea0ef7ee317e710e696ffc6c97.jpg,2,random order,32,0.4346555173397064
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,0,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,1,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,2,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,4,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,8,0.016214599832892418
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,16,0.19985240697860718
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,most important first,32,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,0,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,1,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,2,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,4,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,8,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,16,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,0,random order,32,0.060516662895679474
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,0,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,1,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,2,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,4,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,8,0.13632307946681976
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,16,0.06345874071121216
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,most important first,32,0.1746593713760376
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,0,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,1,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,2,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,4,0.0
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,8,0.08900485187768936
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,16,0.09914514422416687
+RF-DETR Small,DSC05537_jpg.rf.3e6f4290b92683cf6c64c65f301c56de.jpg,1,random order,32,0.06533709913492203
