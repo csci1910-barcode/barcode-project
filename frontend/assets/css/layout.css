@@ -1,14 +1,35 @@
 /* Page layout: header, the one row of controls that scopes everything below it, the photo on
    the left with the numbers on the right, then full-width sections. */
 
-.top { display: flex; justify-content: space-between; align-items: flex-start; gap: 16px;
-       max-width: 1320px; margin: 0 auto 16px; }
+/* full-width navy band with the deck's rust rule under it */
+.top { margin: 0 -24px 20px; padding: 18px 24px 16px; background: var(--header); color: var(--header-ink);
+       border-bottom: 4px solid var(--header-rule); }
+.top-inner { display: flex; justify-content: space-between; align-items: center; gap: 16px;
+             max-width: 1320px; margin: 0 auto; }
+.brand { display: flex; align-items: center; gap: 14px; }
+.logo { width: 40px; height: 40px; flex: none; fill: var(--header-ink); }
+.logo .gap { fill: none; stroke: #f2a65a; stroke-width: 1.5; stroke-dasharray: 2 1.5; }
+.eyebrow { font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase;
+           color: var(--header-sub); }
+.top h1 { font-size: 24px; letter-spacing: -0.02em; line-height: 1.2; }
+.top .sub { color: var(--header-sub); font-size: 13px; }
+.top-actions { display: flex; align-items: center; gap: 10px; }
+.top button { background: transparent; color: var(--header-ink); border-color: rgba(255, 255, 255, 0.35); }
+.top button:hover { background: rgba(255, 255, 255, 0.10); border-color: rgba(255, 255, 255, 0.6); }
+.top :focus-visible { outline-color: var(--header-ink); }
+.pill { display: inline-flex; align-items: center; gap: 6px; font-size: 12px; color: var(--header-sub);
+        border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 999px; padding: 4px 10px; }
+.pill::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: #3ccf6e; }
 
 .layout { max-width: 1320px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) 380px;
           gap: 16px; align-items: start; }
 @media (max-width: 1000px) { .layout { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 640px) { .top .sub, .pill { display: none; } }
 .side { display: grid; gap: 12px; }
 
 .section { max-width: 1320px; margin: 16px auto 0; }
 .section-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline;
                 gap: 6px 16px; }
+
+.foot { max-width: 1320px; margin: 24px auto 0; color: var(--text-muted); font-size: 12px;
+        text-align: center; }
