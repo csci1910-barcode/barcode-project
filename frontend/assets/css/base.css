@@ -8,11 +8,13 @@
      ordinal checks in both modes, and each blue step stays apart from its red step under
      simulated colour blindness (worst ΔE 13.1). Dark mode has its own steps, not a flip.
    - --on-weak / --on-strong: text on steps 1-2 / 3-4 (every pair >= 4.7:1)
-   - status colours only for the restock status, always with an icon and a label */
+   - status colours only for the restock status, always with an icon and a label
+   - --brand / --brand-*: page chrome only (header, primary button, selection rings), the deck's
+     navy; never a data colour */
 
 .viz-root {
   color-scheme: light;
-  --page: #f9f9f7;
+  --page: #f4f2ec;
   --surface-1: #fcfcfb;
   --text-primary: #0b0b0b;
   --text-secondary: #52514e;
@@ -38,6 +40,14 @@
   --on-weak: #0b0b0b;
   --on-strong: #ffffff;
   --on-mid: #0b0b0b;
+  --brand: #14213d;
+  --brand-ink: #ffffff;
+  --brand-soft: rgba(20, 33, 61, 0.08);
+  --header: #14213d;
+  --header-ink: #ffffff;
+  --header-sub: #c9d3e3;
+  --header-rule: #a84b16;
+  --shadow: 0 1px 2px rgba(20, 33, 61, 0.05), 0 6px 20px rgba(20, 33, 61, 0.05);
 }
 @media (prefers-color-scheme: dark) {
   :root:where(:not([data-theme="light"])) .viz-root {
@@ -66,6 +76,14 @@
     --on-weak: #f0efec;
     --on-strong: #0b0b0b;
     --on-mid: #f0efec;
+    --brand: #c9d3e3;
+    --brand-ink: #0b0b0b;
+    --brand-soft: rgba(201, 211, 227, 0.10);
+    --header: #14213d;
+    --header-ink: #ffffff;
+    --header-sub: #c9d3e3;
+    --header-rule: #a84b16;
+    --shadow: 0 1px 2px rgba(0, 0, 0, 0.30);
   }
 }
 :root[data-theme="dark"] .viz-root {
@@ -94,6 +112,14 @@
   --on-weak: #f0efec;
   --on-strong: #0b0b0b;
   --on-mid: #f0efec;
+  --brand: #c9d3e3;
+  --brand-ink: #0b0b0b;
+  --brand-soft: rgba(201, 211, 227, 0.10);
+  --header: #14213d;
+  --header-ink: #ffffff;
+  --header-sub: #c9d3e3;
+  --header-rule: #a84b16;
+  --shadow: 0 1px 2px rgba(0, 0, 0, 0.30);
 }
 
 * { box-sizing: border-box; }
@@ -104,11 +130,11 @@ body { margin: 0; }
   background: var(--page);
   color: var(--text-primary);
   font: 14px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif;
-  padding: 20px 24px 40px;
+  padding: 0 24px 32px;
 }
 h1, h2, h3 { margin: 0; font-weight: 600; }
 h1 { font-size: 22px; }
-h2 { font-size: 15px; margin-bottom: 4px; }
+h2 { font-size: 16px; margin-bottom: 4px; letter-spacing: -0.01em; }
 h3 { font-size: 14px; margin-bottom: 2px; }
 p { margin: 0; }
 .muted { color: var(--text-muted); }
@@ -118,15 +144,19 @@ p { margin: 0; }
 .card {
   background: var(--surface-1);
   border: 1px solid var(--border);
-  border-radius: 10px;
+  border-radius: 12px;
   padding: 16px;
+  box-shadow: var(--shadow);
 }
 
 button, .button {
-  font: inherit; cursor: pointer; border-radius: 6px; padding: 6px 12px;
+  font: inherit; font-weight: 500; cursor: pointer; border-radius: 8px; padding: 7px 14px;
   border: 1px solid var(--axis); background: var(--surface-1); color: var(--text-primary);
+  transition: background 0.15s, border-color 0.15s;
 }
-button:hover, .button:hover { background: var(--hover); }
+button:hover, .button:hover { background: var(--hover); border-color: var(--text-muted); }
+.button.primary { background: var(--brand); border-color: var(--brand); color: var(--brand-ink); }
+.button.primary:hover { background: color-mix(in srgb, var(--brand) 86%, var(--page)); }
 :focus-visible { outline: 2px solid var(--text-primary); outline-offset: 2px; }
 .button:focus-within { outline: 2px solid var(--text-primary); outline-offset: 2px; }
 button.link { border: 0; padding: 0; background: none; color: var(--text-secondary);
