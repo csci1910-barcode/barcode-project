@@ -3,9 +3,10 @@
     python -m barcode.app.server        # or `make app`, then open http://127.0.0.1:8000
     python -m barcode.app.server --cpu  # while a training run has the GPU
 
-The page itself is the plain HTML/CSS/JS in frontend/ (no build step). Every trained detector in
-runs/detect can be picked: YOLO and RT-DETR (weights/best.pt) and RF-DETR
-(checkpoint_best_total.pth), all through barcode.modeling.detectors.Detector. Boxes are turned
+The page itself is the plain HTML/CSS/JS in frontend/ (no build step). The five detectors we
+report (LABELS) can be picked: YOLO and RT-DETR (weights/best.pt) and RF-DETR
+(checkpoint_best_total.pth), all through barcode.modeling.detectors.Detector. The other runs in
+runs/detect (extra seeds, ablations) are left out of the demo. Boxes are turned
 into the same 13x13 tile grid as barcode/modeling/baselines.py, so the empty share shown is the
 number the restock rule and the reported metrics use. Model metrics and the comparison matrices
 come from `python -m barcode.modeling.detectors compare` (reports/deep_models_val*.csv).
@@ -74,13 +75,18 @@ _models: dict = {}
 _results: dict = {}  # (model, image hash, stretch) -> detections, so switching back is instant
 
 
+def demo_runs() -> dict:
+    """Run name -> weights of the detectors the demo offers (the ones in LABELS that are trained)."""
+    return {name: path for name, path in run_weights().items() if name in LABELS}
+
+
 def tile_string(tiles: np.ndarray) -> str:
     return "".join("1" if t else "0" for t in tiles)
 
 
 def get_model(name: str) -> Detector:
     if name not in _models:
-        det = Detector(run_weights()[name], device=_device["name"])
+        det = Detector(demo_runs()[name], device=_device["name"])
         det.boxes([np.zeros((SIZE, SIZE, 3), np.uint8)])  # warm-up: keep GPU start-up out of the timing
         _models[name] = det
     return _models[name]
@@ -119,7 +125,7 @@ def scored() -> pd.DataFrame | None:
 def models():
     table = scored()
     rows = []
-    for name in run_weights():
+    for name in demo_runs():
         m = table.loc[name] if table is not None and name in table.index else None
         rows.append({
             "name": name,
@@ -141,7 +147,7 @@ def comparison():
     table = scored()
     if table is None or not OUT_PAIRS.exists():
         return {"available": False}
-    names = [n for n in table.index if n in run_weights()]
+    names = [n for n in table.index if n in demo_runs()]
     pairs = pd.read_csv(OUT_PAIRS)
     pairs = pairs[pairs["model_a"].isin(names) & pairs["model_b"].isin(names)]
     return {
@@ -168,7 +174,7 @@ def samples():
 @api.post("/api/predict")
 def predict(model: Annotated[str, Form()], stretch: Annotated[bool, Form()] = True,
             sample: Annotated[str, Form()] = "", file: Annotated[UploadFile | None, File()] = None):
-    if model not in run_weights():
+    if model not in demo_runs():
         raise HTTPException(404, f"Unknown model {model!r}.")
     if sample:
         if sample not in SAMPLES:

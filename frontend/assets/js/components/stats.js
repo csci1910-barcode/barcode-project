@@ -5,6 +5,7 @@ import { $, el } from "../utils/dom.js";
 import { key, ones, pct, tileCounts } from "../utils/format.js";
 
 const DEVICES = { mps: "Apple GPU (MPS)", cpu: "CPU", cuda: "NVIDIA GPU", 0: "NVIDIA GPU" };
+export const deviceName = (device) => DEVICES[device] || device;
 
 export function renderStats(result, conf, boxes, alert, device) {
   const tiles = result.tiles[key(conf)];
@@ -28,7 +29,7 @@ export function renderStats(result, conf, boxes, alert, device) {
   $("gaps").textContent = String(boxes.length);
   $("gaps-note").textContent = `boxes at confidence ≥ ${conf.toFixed(2)}`;
   $("ms").textContent = `${Math.round(result.ms)} ms`;
-  $("device").textContent = `on ${DEVICES[device] || device}`;
+  $("device").textContent = `on ${deviceName(device)}`;
 
   if (!result.truth) {
     for (const id of ["truth-share", "img-f1"]) $(id).textContent = "–";

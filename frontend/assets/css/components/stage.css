@@ -1,24 +1,39 @@
 /* The photo with its overlays, the legend and the upload / compare actions. */
 
 .stage { position: relative; }
+.stage-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
+              gap: 10px; margin-bottom: 12px; }
+.stage-head h2 { margin: 0; }
 .drop { position: relative; display: grid; place-items: center; min-height: 360px;
-        border-radius: 8px; background: var(--page); overflow: hidden; }
-.drop.dragging { outline: 2px dashed var(--text-secondary); outline-offset: -6px; }
-#canvas { display: block; }
+        border-radius: 10px; background: var(--page); overflow: hidden; }
+.drop:has(> .empty-state:not([hidden])) { border: 2px dashed var(--axis); }
+.drop.dragging { outline: 2px dashed var(--brand); outline-offset: -6px; background: var(--brand-soft); }
+#canvas { display: block; border-radius: 8px; }
 .busy #canvas { opacity: 0.45; transition: opacity 0.15s; }
-.empty-state { position: absolute; inset: 0; display: grid; place-items: center; padding: 24px;
-               text-align: center; color: var(--text-muted); }
-.stage-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center;
-             gap: 10px; margin-top: 12px; }
-.actions { display: flex; gap: 8px; }
+.empty-state { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center;
+               gap: 10px; padding: 24px; text-align: center; color: var(--text-muted); }
+.empty-state svg { width: 34px; height: 34px; fill: none; stroke: currentColor; stroke-width: 1.6;
+                   stroke-linecap: round; stroke-linejoin: round; }
+
+/* shown over the dimmed photo while the model runs */
+.busy-note { position: absolute; top: 12px; left: 50%; transform: translateX(-50%); display: none;
+             align-items: center; gap: 8px; padding: 6px 12px; border-radius: 999px; font-size: 13px;
+             background: var(--surface-1); color: var(--text-primary); box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18); }
+.busy .busy-note { display: inline-flex; }
+.spinner { width: 14px; height: 14px; border-radius: 50%; border: 2px solid var(--axis);
+           border-top-color: var(--text-primary); animation: spin 0.8s linear infinite; }
+@keyframes spin { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .spinner { animation: none; } }
+
+.actions { display: flex; flex-wrap: wrap; gap: 8px; }
 .caption { margin-top: 8px; color: var(--text-secondary); font-size: 13px; }
 .caption.error { color: var(--text-primary); }
 .caption.error::before { content: "⚠ "; color: var(--critical); }
 
-.legend { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px;
+.legend { list-style: none; margin: 12px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px 16px;
           color: var(--text-secondary); font-size: 13px; }
 .legend li { display: inline-flex; align-items: center; gap: 6px; }
-.key { width: 18px; height: 12px; border-radius: 2px; display: inline-block; }
+.key { width: 18px; height: 12px; border-radius: 2px; display: inline-block; flex: none; }
 .key.pred { border: 2px solid var(--pred); }
 .key.truth { border: 2px dashed var(--truth); }
 .key.tile { background: var(--pred); opacity: 0.38; }

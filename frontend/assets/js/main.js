@@ -8,7 +8,7 @@ import { renderChart, renderTable } from "./components/chart.js";
 import { compareAll, markCompareSelected } from "./components/compare.js";
 import { buildGallery, markSelected } from "./components/gallery.js";
 import { renderHeadToHead, renderMetricsMatrix } from "./components/matrix.js";
-import { renderStats } from "./components/stats.js";
+import { deviceName, renderStats } from "./components/stats.js";
 import { modelInfo, state } from "./state.js";
 import { $, el } from "./utils/dom.js";
 
@@ -175,6 +175,8 @@ async function init() {
     state.models = info.models;
     state.device = info.device;
     state.comparison = comparison;
+    $("device-pill").textContent = `Running on ${deviceName(info.device)}`;
+    $("device-pill").hidden = false;
     $("model").replaceChildren(...state.models.map((m) => el("option", { value: m.name },
       `${m.label} · ${m.trained_on}${m.metrics ? ` · mAP50-95 ${m.metrics["mAP50-95"].toFixed(3)}` : ""}`)));
     $("matrices").hidden = !comparison.available;
