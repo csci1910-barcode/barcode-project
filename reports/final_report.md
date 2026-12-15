@@ -244,7 +244,7 @@ The models miss small and thin gaps: recall is 0.73–0.83 on the smallest third
 
 ## 7. Responsible AI
 
-This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 1 post (**[team: add the link]**).
+This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 1 post.
 
 **Distribution shift.** A deployed model would meet other stores, coolers, camera heights, lighting and packaging. On our lab shelf, the best model's tile F1 falls from 0.921 to 0.788, the others' fall to 0.32–0.54, and every model finds fewer than half of the gaps. A store that trusted our test numbers would miss most of its gaps without knowing it. Before deployment we would score the model on a few hundred labelled photos from the target store, set the alert level there, monitor how often flagged shelves turn out to be full, and retrain when the score drops.
 
@@ -252,9 +252,9 @@ This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 
 
 **Foreseeable misuse.** Gap counts could become scores that blame staff, a way to monitor workers in the photos, or a way to track competitors' stock. Shelf-level alerts instead of per-person scores, blurring people and keeping photos local reduce the risk; our demo runs on one computer and stores nothing.
 
-**Data terms.** The Roboflow data is CC BY 4.0, credited here and in `data/README.md`. SKU-110K is for "academic and non-commercial purposes" only [15], and we use 57 of its images for coursework (**[team: make the repository private or remove these images before the final tag]**). The photos carry no personal labels, but we have not screened every image for bystanders.
+**Data terms.** The Roboflow data is CC BY 4.0, credited here and in `data/README.md`. SKU-110K allows "academic and non-commercial purposes" [15]; we use 57 of its images, credited, in this non-commercial course project. The photos carry no personal labels, but we have not screened every image for bystanders.
 
-**What changed because of the post** (**[team: confirm]**): the lighting audit with a pre-set criterion, the shortcut probe, and a local-only demo.
+**What changed because of the post:** the lighting audit with a pre-set criterion, the shortcut probe, and a local-only demo.
 
 ## 8. Discussion
 
@@ -265,7 +265,7 @@ This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 
 **Limitations.**
 - *Small evaluation sets.* About 150 test photos cannot separate tile-F1 differences under about 0.01, so we rank the detectors by box tightness, not by the restock metric.
 - *One store dataset and one lab shelf.* Neither tells us how a model would do in a new store.
-- *The source shortcut is still open.* We did not retrain with re-encoded full shelves or test on real full-shelf photos.
+- *The shortcut is still open.* We did not retrain on re-encoded full shelves or test real ones.
 - *Unequal budgets and thin interpretability evidence.* RF-DETR trained 30 epochs and the others 50, while the YOLO models were still improving. The maps cover correct detections on 12 photos only.
 
 ## 9. Teamwork
@@ -275,12 +275,12 @@ This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 
 | Member | Declared role | Work streams owned | Main contributions |
 |---|---|---|---|
 | Qazim Pali (@qpali) | infrastructure and reproducibility | data engineering; deep models 2 and 3; shared scorer; distribution shift; responsible AI; demo | repository skeleton ([a233972](https://github.com/csci1910-barcode/barcode-project/commit/a233972)); EDA and cleaning ([fa92108](https://github.com/csci1910-barcode/barcode-project/commit/fa92108), [f2b340f](https://github.com/csci1910-barcode/barcode-project/commit/f2b340f)); split v2 and lab shelf ([78357ff](https://github.com/csci1910-barcode/barcode-project/commit/78357ff)); tile baselines and MLP ([dadec3f](https://github.com/csci1910-barcode/barcode-project/commit/dadec3f)); data README and experiment log ([ca96436](https://github.com/csci1910-barcode/barcode-project/commit/ca96436)); YOLO11m, RF-DETR, RT-DETR-L, scorer and demo ([e2526ee](https://github.com/csci1910-barcode/barcode-project/commit/e2526ee)); demo redesign ([PR #1](https://github.com/csci1910-barcode/barcode-project/pull/1)); extra seeds, test and lab scoring, probes and sanity checks, this report |
-| Tahir Zogaj (@TahirZogaj) | experimentation | baselines; ablation | YOLO11n pilot E1 ([fa7f9f3](https://github.com/csci1910-barcode/barcode-project/commit/fa7f9f3)); classical tile baselines ([0475e59](https://github.com/csci1910-barcode/barcode-project/commit/0475e59)); validation and interpretability notebook ([82caf56](https://github.com/csci1910-barcode/barcode-project/commit/82caf56)); YOLO11n seeds, ablation and seed options ([d8d3020](https://github.com/csci1910-barcode/barcode-project/commit/d8d3020)) |
-| Feriha Ozturk (@ferihao) | analysis and documentation | EDA; deep model 1 (YOLO11n); interpretability; README and report | EDA notebook and figures ([a01ac65](https://github.com/csci1910-barcode/barcode-project/commit/a01ac65), [1dc2b7a](https://github.com/csci1910-barcode/barcode-project/commit/1dc2b7a)); YOLO11n fine-tuning E3 ([6758cf6](https://github.com/csci1910-barcode/barcode-project/commit/6758cf6), [2a259ab](https://github.com/csci1910-barcode/barcode-project/commit/2a259ab)); README and reproduction steps ([9d3fa22](https://github.com/csci1910-barcode/barcode-project/commit/9d3fa22), [429a175](https://github.com/csci1910-barcode/barcode-project/commit/429a175), [d42a893](https://github.com/csci1910-barcode/barcode-project/commit/d42a893)); progress update ([91ccb5c](https://github.com/csci1910-barcode/barcode-project/commit/91ccb5c)); proposal ([797854f](https://github.com/csci1910-barcode/barcode-project/commit/797854f)) |
+| Tahir Zogaj (@TahirZogaj) | experimentation | baselines; ablation | YOLO11n pilot E1 ([fa7f9f3](https://github.com/csci1910-barcode/barcode-project/commit/fa7f9f3)); classical tile baselines ([0475e59](https://github.com/csci1910-barcode/barcode-project/commit/0475e59)); validation and interpretability notebook ([82caf56](https://github.com/csci1910-barcode/barcode-project/commit/82caf56)); YOLO11n seeds and ablation ([d8d3020](https://github.com/csci1910-barcode/barcode-project/commit/d8d3020)); fresh-clone test |
+| Feriha Ozturk (@ferihao) | analysis and documentation | EDA; deep model 1 (YOLO11n); interpretability; README and report | EDA notebook and figures ([a01ac65](https://github.com/csci1910-barcode/barcode-project/commit/a01ac65), [1dc2b7a](https://github.com/csci1910-barcode/barcode-project/commit/1dc2b7a)); YOLO11n fine-tuning E3 ([6758cf6](https://github.com/csci1910-barcode/barcode-project/commit/6758cf6), [2a259ab](https://github.com/csci1910-barcode/barcode-project/commit/2a259ab)); README and reproduction steps ([9d3fa22](https://github.com/csci1910-barcode/barcode-project/commit/9d3fa22), [429a175](https://github.com/csci1910-barcode/barcode-project/commit/429a175), [d42a893](https://github.com/csci1910-barcode/barcode-project/commit/d42a893)); progress update ([91ccb5c](https://github.com/csci1910-barcode/barcode-project/commit/91ccb5c)); proposal ([797854f](https://github.com/csci1910-barcode/barcode-project/commit/797854f)); fresh-clone test |
 
-**How we worked.** **[Team to write: meetings, how decisions were made, one disagreement and its resolution, what we would change, whether the workload was even.]** Work was split by stream (Table 10), long runs were queued one at a time on whichever laptop was free (`runs/train-queue.status`), and decisions such as moving to split v2 are recorded in `docs/`.
+**How we worked.** We met on Zoom calls and used a team Discord channel day to day. Work was split by stream (Table 10), long runs were queued one at a time on whichever laptop was free (`runs/train-queue.status`), and decisions such as moving to split v2 were agreed together and recorded in `docs/`. All three of us tested each other's work; testing has no commits.
 
-**Reproducibility test.** **[Team: name and date.]** A fresh clone ran `make checkpoint` and reproduced the MLP baseline (tile F1 0.639 ± 0.014 against 0.634 ± 0.009).
+**Reproducibility test.** From a fresh clone, Tahir Zogaj and Feriha Ozturk reproduced the MLP baseline (tile F1 0.639 ± 0.014 against 0.634 ± 0.009); on December 14, a clean clone with the release downloads reproduced our validation scores exactly.
 
 ## 10. Conclusion
 
@@ -288,7 +288,7 @@ We asked whether one shelf photo is enough for a deep detector to find the empty
 
 ## AI-Use Statement
 
-We used Claude Code (Anthropic) for code drafts, debugging and editing this report; we ran and read all AI-written code, and every number comes from a script and a file in the repository. The full record is in `docs/ai-usage.md`.
+We used Claude Code (Anthropic) for code drafts, debugging and editing. We ran and read all its code, and every number comes from a script in the repository. Record: `docs/ai-usage.md`.
 
 ## References
 

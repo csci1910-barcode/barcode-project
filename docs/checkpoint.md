@@ -15,7 +15,7 @@ One command, `make checkpoint` (about 15 minutes on an M-series laptop CPU), run
    hand-made tile features (colour, brightness, edges, HOG, position) → non-deep baselines and a small MLP, 3 seeds; the
    pilot YOLO11n is scored on the same tiles → `reports/checkpoint_baselines_val.csv` and `_summary.csv`.
 
-Run from a fresh clone by: **TODO (name, date)**.
+Run from a fresh clone by: Tahir Zogaj and Feriha Ozturk.
 
 ## Numbers
 
