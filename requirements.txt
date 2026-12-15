@@ -1,28 +1,31 @@
-fastapi
-imagehash
-ipython
-jupyterlab
-loguru
-matplotlib
-notebook
-numpy
-opencv-python<5
-pandas
-pip
-pytest
-python-dotenv
-python-multipart
+fastapi==0.162.5
+imagehash==4.3.2
+ipython==8.39.0
+jupyterlab==4.6.6
+loguru==0.8.0
+matplotlib==3.10.9
+notebook==7.6.5
+numpy==1.26.4
+opencv-python==4.11.0.86
+pandas==2.3.3
+pip==26.3
+pytest==9.2.0
+python-dotenv==1.2.4
+python-multipart==0.0.32
 rfdetr==1.12.1
-ruff
-scikit-learn
-tqdm
-typer
+ruff==0.17.5
+scikit-learn==1.7.2
+torch==2.14.1
+torchvision==0.29.2
+tqdm==4.70.1
+typer==0.29.1
 ultralytics==8.4.212
-uvicorn
+uvicorn==0.54.0
 -e .
 
-# ultralytics is pinned to the version every reported run used: unpinned, pip's resolver can fall
-# back to a much older release next to rfdetr (8.4.123 on a fresh install, 2026-11-29).
+# Every version is the one installed in the environment that produced the reported numbers (Python 3.10,
+# 2026-12-14). ultralytics in particular must stay pinned: unpinned, pip's resolver can fall back to a much
+# older release next to rfdetr (8.4.123 on a fresh install, 2026-11-29).
 # rfdetr above is inference only (`detectors compare`, the demo). RF-DETR training needs
 # rfdetr[train], which installs OpenCV 5 (no HOGDescriptor for baselines.py), so it runs in its
 # own environment: `make rfdetr-env`, see barcode/modeling/train_rfdetr.py.

@@ -54,7 +54,7 @@ We re-split the leaky public dataset by photo and held out a lab shelf as an uns
 | Test | 157 | 9 | 148 | 568 | 3 | 0.119 | 13.1% |
 | Lab shelf | 109 | 0 | 109 | 1,399 | 9 | 0.037 | 9.2% |
 
-**Statistics.** Only 13.9% of validation tiles are empty, so always answering "no gap" is 86.1% accurate and accuracy is useless as a metric. Store gaps are medium to large; lab gaps are many and thin, set against a white wall (Figure 2). Store photos vary widely in brightness, so we cut them into dark, medium and bright groups (mean grey level 74.5 and 98.5) for a subgroup check. No lab photo was used for training, selection or tuning.
+**Statistics.** Only 13.9% of validation tiles are empty, so always answering "no gap" is 86.1% accurate and accuracy is useless as a metric. Store gaps are medium to large; lab gaps are many and thin, set against a white wall (Table 1, Figure 2). Store photos vary widely in brightness, so we cut them into dark, medium and bright groups (mean grey level 74.5 and 98.5) for a subgroup check. No lab photo was used for training, selection or tuning.
 
 ![Figure 2](figures/eda/scene_examples.jpg)
 
@@ -117,13 +117,15 @@ On validation, RF-DETR Small ties YOLO11m in tile F1 (+0.009, CI −0.002 to +0.
 | YOLO11m − YOLO11n | +0.002 (−0.004, +0.009) tie | +0.009 (−0.002, +0.019) tie | −0.041 (−0.078, −0.004) | +0.027 (+0.016, +0.039) |
 | RF-DETR Small − MLP | +0.284 (+0.258, +0.313) | – | +0.587 (+0.545, +0.624) | – |
 
-**Which differences are real.** On test, RF-DETR Small fits the tightest boxes. Its mAP50-95 lead over every other detector is real (+0.028 to +0.039), and its seeds agree to within 0.001. In tile F1, which drives the restock decision, the four detectors are within 0.014: RF-DETR's lead over the YOLO models is noise, and only RT-DETR-L is reliably behind. YOLO11m ties YOLO11n on both metrics, so eight times the parameters buys nothing a store would notice. Every detector is 0.27–0.29 tile F1 above the MLP and 0.31–0.32 above the SVM. All models score 0.01–0.04 higher on test than on validation, with the same ranking. False alarms on full shelves are rare, but flattered by the source shortcut (Section 6.4).
+**Which differences are real.** On test (Tables 3 and 4), RF-DETR Small fits the tightest boxes. Its mAP50-95 lead over every other detector is real (+0.028 to +0.039), and its seeds agree to within 0.001. In tile F1, which drives the restock decision, the four detectors are within 0.014: RF-DETR's lead over the YOLO models is noise, and only RT-DETR-L is reliably behind. YOLO11m ties YOLO11n on both metrics, so eight times the parameters buys nothing a store would notice. Every detector is 0.27–0.29 tile F1 above the MLP and 0.31–0.32 above the SVM. All models score 0.01–0.04 higher on test than on validation, with the same ranking. False alarms on full shelves are rare, but flattered by the source shortcut (Section 6.4).
 
 ### 5.3 Training curves
 
 <p align="center"><img src="figures/final/training_curves.png" width="90%"></p>
 
 *Figure 3. Training and validation loss (top; each model's own loss) and validation mAP50-95 (bottom) per epoch; seed 0 solid with its best epoch marked, seeds 1–2 thin. RF-DETR logs no validation loss.*
+
+Figure 3 shows three behaviours:
 
 - **The YOLO models are still learning at epoch 50.** Validation loss falls to the end, and the best epochs are 44–50; the step at epoch 40 is mosaic switching off. They are limited by budget, not overfitting.
 - **RF-DETR Small converges fastest.** It reaches about 0.70 mAP50-95 after 5 epochs and is nearly flat from epoch 9. Plausibly its self-supervised backbone already separates shelf, product and empty space.
@@ -133,7 +135,7 @@ For every model the seeds' best validation mAP50-95 spans at most 0.010.
 
 ### 5.4 Ablation
 
-Tahir Zogaj varied two factors, one at a time, on YOLO11n (E3 recipe, three seeds per arm, `barcode/modeling/ablation.py`). He used YOLO11n because a run takes 2 hours, against 4.3 for RF-DETR. Our expectations (`docs/proposal.md` §6) predate the runs.
+Tahir Zogaj varied two factors, one at a time, on YOLO11n (E3 recipe, three seeds per arm, `barcode/modeling/ablation.py`). He used YOLO11n because a run takes 2 hours, against 4.3 for RF-DETR. Table 5 gives the results; our expectations (`docs/proposal.md` §6) predate the runs.
 
 *Table 5. Ablation on YOLO11n, validation, mean ± std over 3 seeds.*
 
@@ -158,7 +160,7 @@ Tahir Zogaj varied two factors, one at a time, on YOLO11n (E3 recipe, three seed
 | RF-DETR Small | 0.768 → **0.335 ± 0.011** | 0.921 → **0.788 ± 0.019** | **0.029 ± 0.004** |
 | RT-DETR-L | 0.729 → 0.263 ± 0.023 | 0.907 → 0.543 ± 0.037 | 0.057 ± 0.002 |
 
-Since the lab gaps are thin and numerous, and thin gaps were already the weak spot on validation (Section 6.5), we expected every detector to lose most of its recall, and mAP50-95 to drop more than mAP50. The drop is larger than we expected and dwarfs every difference between models on test. mAP50-95 fell from 0.73–0.77 to 0.23–0.34, mAP50 from 0.93–0.96 to 0.39–0.54, and box recall from about 0.90 to 0.38–0.48: the detectors find fewer than half of the lab gaps. Box tightness drops more in relative terms (31–44% of test mAP50-95 kept, against 41–56% of mAP50).
+Since the lab gaps are thin and numerous, and thin gaps were already the weak spot on validation (Section 6.5), we expected every detector to lose most of its recall, and mAP50-95 to drop more than mAP50. The drop (Table 6) is larger than we expected and dwarfs every difference between models on test. mAP50-95 fell from 0.73–0.77 to 0.23–0.34, mAP50 from 0.93–0.96 to 0.39–0.54, and box recall from about 0.90 to 0.38–0.48: the detectors find fewer than half of the lab gaps. Box tightness drops more in relative terms (31–44% of test mAP50-95 kept, against 41–56% of mAP50).
 
 RF-DETR Small is the exception at the tile level: tile F1 0.788, against 0.32–0.38 for the YOLO models and 0.54 for RT-DETR-L, and all its lab differences are real (Table 4). Its box recall still falls to 0.39, so it covers the empty area without one box per labelled gap, perhaps with single boxes spanning neighbouring thin gaps (not checked photo by photo). Its less local evidence (Table 7) and its broader label-free pretraining are two candidate reasons; we did not test which matters. RT-DETR-L, behind on test, beats both YOLO models here by 0.18–0.23 tile F1. The YOLO models also vary most between seeds (YOLO11n 0.26–0.46): a confidence tuned on store photos does not carry over.
 
@@ -187,7 +189,7 @@ We use occlusion sensitivity [18]. Each cell of the 13 × 13 grid is covered by 
 
 *Figure 4. Occlusion maps on three validation photos (columns: YOLO11n E3, YOLO11m, RT-DETR-L, RF-DETR Small). Orange patches cost the detected gap (blue box) the most confidence.*
 
-The expectation held for the core of the gap and partly for the context. 69–78% of the evidence lies inside the box and 16–22% in the ring, which holds the shelf edge and the neighbouring facings. The CNNs are the most local. RF-DETR draws 15% from the rest of the photo, five times YOLO11n's share, consistent with global self-attention. We saw no position prior. The maps cover correct detections only, on 12 photos instead of the 40 we planned.
+The expectation held for the core of the gap and partly for the context (Table 7, Figure 4). 69–78% of the evidence lies inside the box and 16–22% in the ring, which holds the shelf edge and the neighbouring facings. The CNNs are the most local. RF-DETR draws 15% from the rest of the photo, five times YOLO11n's share, consistent with global self-attention. We saw no position prior. The maps cover correct detections only, on 12 photos instead of the 40 we planned.
 
 ### 6.3 Representation-level analysis
 
@@ -204,7 +206,7 @@ We fit linear probes [22] on per-tile features, averaging each feature map over 
 | RF-DETR Small, last encoder output | **0.978** | **0.909** | 1.000 | 0.555 |
 | RF-DETR Small, random weights | 0.840 | 0.495 | 0.996 | 0.925 |
 
-**Emptiness is linearly readable, and training put it there.** Probe AUC is 0.95 for YOLO11m and 0.98 for RF-DETR, against 0.81–0.84 with random weights and 0.89 for hand-made features. RF-DETR separates empty tiles best (AP 0.91 against 0.78). **Training removes lighting.** Random features give the lighting group away (0.79 and 0.93), whereas trained YOLO11m loses it layer by layer (0.74 at layer 2 to 0.44 at the SPPF), consistent with its robustness to brightness (Section 6.4). **Source is readable from everything**, random features included (AUC 0.94–1.00), because full shelves look different, so the probe cannot tell whether a model uses it.
+**Emptiness is linearly readable, and training put it there** (Table 8). Probe AUC is 0.95 for YOLO11m and 0.98 for RF-DETR, against 0.81–0.84 with random weights and 0.89 for hand-made features. RF-DETR separates empty tiles best (AP 0.91 against 0.78). **Training removes lighting.** Random features give the lighting group away (0.79 and 0.93), whereas trained YOLO11m loses it layer by layer (0.74 at layer 2 to 0.44 at the SPPF), consistent with its robustness to brightness (Section 6.4). **Source is readable from everything**, random features included (AUC 0.94–1.00), because full shelves look different, so the probe cannot tell whether a model uses it.
 
 **Intervention.** We removed the probe's "empty" direction from YOLO11m's SPPF output during inference, then the next 7 directions found by refitting on the residual, as in iterative nullspace projection [23], and compared with as many random directions. Nothing changed. Tile F1 stayed at 0.886–0.887 (random directions: 0.886), mAP50-95 at 0.695–0.696, and the probe still decodes emptiness at AUC 0.89. Emptiness is encoded redundantly: a probe shows what is present, not the route the detector takes. We did not train a sparse autoencoder.
 
@@ -226,7 +228,7 @@ We fit linear probes [22] on per-tile features, averaging each feature map over 
 
 ### 6.5 Errors
 
-With one class, every error is a missed gap, an extra box or a box that fits badly.
+With one class, every error is a missed gap, an extra box or a box that fits badly. Table 9 gives recall by gap type.
 
 *Table 9. Recall of labelled gaps on validation at the tuned confidence (IoU ≥ 0.5). Small and large: thirds of box area; thin: width/height < 0.5. Spread: largest minus smallest lighting group, in points.*
 
@@ -278,15 +280,15 @@ This section follows UDL Chapter 21 [20] and D2L §4.7 [21], as in our December 
 
 **How we worked.** **[Team to write: meetings, how decisions were made, one disagreement and its resolution, what we would change, whether the workload was even.]** Work was split by stream (Table 10), long runs were queued one at a time on whichever laptop was free (`runs/train-queue.status`), and decisions such as moving to split v2 are recorded in `docs/`.
 
-**Reproducibility test.** **[Team: name and date.]** A fresh clone ran `make checkpoint` end to end and reproduced the MLP baseline at tile F1 0.639 ± 0.014 against our 0.634 ± 0.009, within the seed spread.
+**Reproducibility test.** **[Team: name and date.]** A fresh clone ran `make checkpoint` and reproduced the MLP baseline (tile F1 0.639 ± 0.014 against 0.634 ± 0.009).
 
 ## 10. Conclusion
 
-We asked whether one shelf photo is enough for a deep detector to find the empty spaces a store manager needs to restock. For store photos like our training data, it is: on our test set RF-DETR Small reaches tile F1 0.921 and mAP50-95 0.768, with the empty share off by 1.4 points, and the other detectors are within 0.014 tile F1 of it. The main limitation is distribution shift: on a lab shelf no model saw, every model finds fewer than half of the gaps (mAP50-95 0.23–0.34), and only RF-DETR Small keeps a usable tile F1 (0.79). Our next step would be to label about 200 photos from a second store, as a second test site and for fine-tuning, because the site, not the model choice, is now the largest source of error.
+We asked whether one shelf photo is enough for a deep detector to find the empty spaces a store manager needs to restock. For store photos like our training data, it is: on our test set RF-DETR Small reaches tile F1 0.921 and mAP50-95 0.768, with the empty share off by 1.4 points, and the other detectors are within 0.014 tile F1 of it. The main limitation is distribution shift: on a lab shelf no model saw, every model finds fewer than half of the gaps (mAP50-95 0.23–0.34), and only RF-DETR Small keeps a usable tile F1 (0.79). Next, we would label about 200 photos from a second store, for testing and fine-tuning, since the site, not the model, is now the largest source of error.
 
 ## AI-Use Statement
 
-We used Claude Code (Anthropic) for code drafts (split, scorer, scoring and interpretability scripts, training wrappers, demo), debugging, and drafting and editing this report. We ran and read all AI-written code, and every number comes from a script and a file in the repository. The full record is in `docs/ai-usage.md` (**[team: create this file]**).
+We used Claude Code (Anthropic) for code drafts, debugging and editing this report; we ran and read all AI-written code, and every number comes from a script and a file in the repository. The full record is in `docs/ai-usage.md`.
 
 ## References
 
@@ -338,18 +340,19 @@ We used Claude Code (Anthropic) for code drafts (split, scorer, scoring and inte
 
 ## Appendix: How to reproduce
 
-`experiments/README.md` lists every run behind a number in this report, with its command, settings, seed, split and output folder.
+`README.md` gives the exact commands; `experiments/README.md` lists every run behind a number in this report (E1–E24),
+with its command, settings, seed, split and output folder.
 
 ```bash
-make checkpoint                                    # split v2 + tile baselines
-python -m barcode.modeling.ablation                # YOLO11n seeds and ablation arms (Table 5)
-make train-models                                  # YOLO11m, RF-DETR Small, RT-DETR-L, seed 0
-python -m barcode.modeling.detectors train yolo11m --seed 1          # and --seed 2; rtdetr-l the same way
-.venv-rfdetr/bin/python -m barcode.modeling.train_rfdetr small --seed 1   # and --seed 2
-python -m barcode.modeling.score_seeds             # validation, seeds 0-2 (Table 2)
+make requirements && make data && make weights     # pinned environment, data and every checkpoint (v2-files release)
+python -m barcode.modeling.final_eval              # Tables 3, 4 and 6 from the downloaded checkpoints
+python -m barcode.modeling.score_seeds             # Table 2 (YOLO11m, RF-DETR Small, RT-DETR-L)
+python -m barcode.modeling.ablation summary        # Table 2 (YOLO11n) and Table 5
+make checkpoint                                    # split v2 and the tile baselines
 python -m barcode.plots training-curves            # Figure 3
-python -m barcode.modeling.final_eval              # test and lab shelf, once (Tables 3, 4, 6)
-python -m barcode.modeling.interpret probe         # Table 8
-python -m barcode.modeling.interpret insertion     # Figure 5
-python -m barcode.modeling.interpret randomization # Figure 6
+python -m barcode.modeling.interpret probe         # Table 8; `insertion` -> Figure 5, `randomization` -> Figure 6
 ```
+
+Training from scratch: `python -m barcode.modeling.ablation train {base,scratch,nomosaic} --seeds 0,1,2`,
+`python -m barcode.modeling.detectors train {yolo11m,rtdetr-l} --seed N` and
+`.venv-rfdetr/bin/python -m barcode.modeling.train_rfdetr small --seed N` (after `make rfdetr-env`), for N = 0, 1, 2.

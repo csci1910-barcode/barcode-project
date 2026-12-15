@@ -1,248 +1,136 @@
-# barcode-project
+# barcode-project: finding empty shelf space
 
 <a target="_blank" href="https://cookiecutter-data-science.drivendata.org/">
     <img src="https://img.shields.io/badge/CCDS-Project%20template-328F97?logo=cookiecutter" />
 </a>
 
-Detecting empty shelf space (out-of-stock gaps) on retail shelf photos with deep learning object detectors.
+**Question.** Is one photo of a retail shelf enough for a deep detector to find every empty space (a *gap*) and tell a
+grocery store's replenishment manager which shelves to restock? We compare three detector families (YOLO11, RT-DETR,
+RF-DETR) with tile classifiers on hand-made features, on a leak-free re-split of the public Roboflow *Retail Shelf
+Availability* dataset, and test them once on a lab shelf no model saw.
 
-# Retail Shelf Stock & Vacancy Detection
+**Final report:** [reports/final_report.md](reports/final_report.md). Course: CSCI 1910, team Barcode.
 
-**Team Callsign:** Barcode  
-**Team Members:**  
-- Qazim Pali   
-- Tahir Zogaj 
-- Feriha Ozturk  
+## Team and work streams
 
-## Project Overview
-Detecting low-stock and out-of-stock products on retail shelves using computer vision models (comparing one-stage, two-stage, and transformer-based detectors).
+| Member | Role | Work streams |
+|---|---|---|
+| Qazim Pali (@qpali) | infrastructure and reproducibility | data engineering and split; deep models 2 and 3 (RF-DETR Small, RT-DETR-L) and YOLO11m; shared scorer and uncertainty; distribution shift; responsible AI; demo |
+| Tahir Zogaj (@TahirZogaj) | experimentation | baselines; YOLO11n pilot; ablation and YOLO11n seeds; validation and interpretability notebook |
+| Feriha Ozturk (@ferihao) | analysis and documentation | EDA; deep model 1 (YOLO11n fine-tuning); interpretability plan; README and report |
 
-## Key data findings
+## Main results (test split, 157 photos, mean ± std over 3 seeds)
 
-From `notebooks/eda/1.0-qp-eda-and-cleaning.ipynb` and `1.1-extra-eda-cleaned-data.ipynb`:
+| Model | mAP50-95 | mAP50 | Tile F1 | Empty-share error |
+|---|---|---|---|---|
+| SVM (RBF), non-deep baseline | – | – | 0.600 ± 0.003 | 0.083 ± 0.001 |
+| MLP 128-64, simple neural baseline | – | – | 0.636 ± 0.006 | 0.040 ± 0.000 |
+| YOLO11n | 0.731 ± 0.005 | 0.939 ± 0.003 | 0.914 ± 0.001 | 0.017 ± 0.000 |
+| YOLO11m | 0.740 ± 0.005 | 0.944 ± 0.003 | 0.916 ± 0.007 | 0.015 ± 0.000 |
+| **RF-DETR Small** | **0.768 ± 0.000** | **0.964 ± 0.003** | **0.921 ± 0.002** | **0.014 ± 0.000** |
+| RT-DETR-L | 0.729 ± 0.005 | 0.934 ± 0.003 | 0.907 ± 0.004 | 0.017 ± 0.000 |
 
-- **Fewer unique photos than files.** The Roboflow export has 4,588 images but only about 1,080 unique photos. Most training photos come with 3-6 augmented copies, often mirrored.
-- **The original split leaks.** 88% of the original val/test images have a copy in train, so we re-split 70/15/15 by near-duplicate group (`data/processed/retail-gap/`).
-- **Labels cleaned to one class.** Class `"0"` was a batch of gaps under another name (merged into `gap`), and `UROP` had no boxes (dropped).
-- **No full shelves in the source data.** Every Roboflow image contains a gap, so 57 fully stocked SKU-110K shelves were added as "no gap" images.
-- **Source shortcut.** Image size alone separates those 57 shelves from the gap images (AUC 1.0), so full-shelf scores are not trusted until the SKU-110K images match the Roboflow format.
+This is Table 3 of the report (`reports/final_eval_summary.csv`). On the held-out lab shelf every model drops to
+mAP50-95 0.23–0.34; only RF-DETR Small keeps a usable tile F1 (0.79). Test and the lab shelf were scored once, on
+2026-12-14, after every choice was fixed on validation.
 
-## Checkpoint (2026-11-24)
+## Reproduce the main results table
 
-**One command, from the raw data to the saved validation metric** (about 15 minutes on a laptop CPU, after the setup in "Reproducing our results", step 1):
-
-```bash
-make checkpoint
-```
-
-It runs `python -m barcode.split` (raw Roboflow export + saved index → fixed split v2 in `data/processed/retail-gap/` and the held-out `data/processed/shift-lab/`) and then `python -m barcode.modeling.baselines --split val --seeds 0,1,2 --out-name checkpoint_baselines_val`, which writes `reports/checkpoint_baselines_val.csv` and `reports/checkpoint_baselines_val_summary.csv`.
-
-Run from a fresh clone by: **TODO (teammate's name, date, any difference from the numbers below)**.
-
-| Validation, split v2 (154 images, 26,026 tiles) | Gap F1, mean ± std over 3 seeds |
-|---|---|
-| Logistic regression | 0.554 ± 0.001 |
-| Random forest | 0.553 ± 0.001 |
-| **SVM (RBF), best non-deep baseline** | **0.608 ± 0.007** |
-| **MLP 128-64, simple neural baseline** | **0.634 ± 0.009** |
-| YOLO11n pilot (trained on split v1), one run | 0.856 |
-
-- **The split:** [data/README.md](data/README.md) (counts, grouping rule, the shift setting).
-- **Every run:** [experiments/README.md](experiments/README.md).
-- **Plan for the next weeks (one page):** [docs/checkpoint.md](docs/checkpoint.md).
-
-## New deep models (2026-11-28)
-
-Three COCO-pretrained detectors trained on split v2 (one seed each) and compared with the YOLO11n pilots by one scorer on the **validation** split (154 photos); test and shift-lab stay untouched. Details, setup and caveats: [docs/deep-models.md](docs/deep-models.md).
-
-| Validation, split v2 (154 photos) | Family | mAP50-95 | mAP50 | Tile F1 | Empty-share error | ms / photo (M4 Pro GPU) |
-|---|---|---|---|---|---|---|
-| **RF-DETR Small, best model** | transformer, DINOv2 backbone | **0.734** | **0.944** | **0.917** | **0.017** | 22.6 |
-| YOLO11m | one-stage CNN | 0.725 | 0.931 | 0.908 | 0.019 | 20.8 |
-| YOLO11n fine-tuned (E3, split v1) | one-stage CNN | 0.714 | 0.933 | 0.906 | 0.018 | 6.8 |
-| RT-DETR-L | transformer, CNN backbone | 0.695 | 0.921 | 0.896 | 0.021 | 32.1 |
-| YOLO11n pilot (E1, split v1) | one-stage CNN | 0.680 | 0.911 | 0.878 | 0.025 | 6.6 |
-
-RF-DETR Small beats our best YOLO11n by +0.020 mAP50-95 (paired bootstrap 95% CI +0.002 to +0.038). Against the size-matched YOLO11m, its +0.009 (CI −0.006 to +0.026) is a tie within noise.
-
-## Demo: a local website
-
-```bash
-make weights    # once: the RF-DETR weights (122 MB) are too big for git, so they come from the GitHub release
-make app        # then open http://127.0.0.1:8000  (python -m barcode.app.server; add --cpu while a training runs)
-```
-
-Pick a validation photo or drop in your own shelf photo. Any trained model draws the gaps it finds, the share of the shelf that is empty, and a restock alert. Two matrices compare every model, metric by metric and head to head. Everything runs on this computer: no accounts, nothing uploaded. The page is plain HTML/CSS/JS in `frontend/`, served by `barcode/app/server.py`.
-
-![Demo: RF-DETR Small on a validation photo, the stat tiles and the model matrices](reports/figures/demo/demo-light.jpg)
-
-## Results
-
-Task: detect `gap` (empty shelf space) boxes. The table below is on the **test** split (174 images, grouped so no photo appears in two splits).
-
-> **Pilot runs, split v1 (before the checkpoint).** These YOLO runs were trained and scored on the pre-checkpoint split, which still contained the lab shelf, and were shown in our progress updates. Nothing was chosen on test. From the checkpoint on, the split is fixed (v2, see [data/README.md](data/README.md)), the lab shelf is the held-out distribution-shift set, and test and shift are evaluated once at the end. The validation baselines for the checkpoint are in the [Checkpoint](#checkpoint-2026-11-24) section.
-
-| Model | Precision | Recall | mAP50 | mAP50-95 | Tile F1 |
-|---|---|---|---|---|---|
-| YOLO11n baseline (10 epochs) | 0.864 | 0.894 | 0.930 | 0.648 | 0.891 |
-| YOLO11n fine-tuned (+50 epochs) | 0.917 | 0.929 | 0.947 | 0.697 | 0.919 |
-
-Tile F1 is the 32×32 tile-level gap score at a confidence chosen on validation (0.60 baseline, 0.45 fine-tuned). Full tables are in `reports/yolo_finetune_comparison.csv`, and the changes and caveats are written up in [docs/finetune-yolo11n.md](docs/finetune-yolo11n.md).
-
-### Classical baselines vs. YOLO (tile-level task)
-
-The classical models cannot output boxes, so every model is scored on the same tile task: each image is resized to 416×416 and cut into a 13×13 grid of 32×32 tiles, and a tile is "gap" when more than half of it lies inside a gap box (YOLO's predicted boxes are converted the same way). The classical models use hand-made tile features (colour, brightness, edges, HOG, position). **These numbers are on the validation split (172 images).**
-
-| Model | Accuracy | Gap precision | Gap recall | Gap F1 | Empty-share error (lower is better) |
-|---|---|---|---|---|---|
-| Logistic regression | 0.777 | 0.362 | 0.812 | 0.500 | 0.173 |
-| Decision tree | 0.806 | 0.396 | 0.791 | 0.528 | 0.138 |
-| Random forest | 0.898 | 0.791 | 0.354 | 0.489 | 0.079 |
-| **SVM (RBF), best classical model** | 0.855 | 0.481 | 0.734 | 0.582 | 0.087 |
-| YOLO11n baseline (conf 0.25) | 0.959 | 0.801 | 0.929 | 0.860 | 0.032 |
-| YOLO11n fine-tuned (conf 0.25) | n/a | 0.861 | 0.912 | 0.886 | 0.023 |
-
-"Empty-share error" is the mean absolute difference between the predicted and labelled share of each shelf that is empty, the input to a restock rule. The classical rows come from `reports/baselines_tiles_val.csv` (`python -m barcode.modeling.baselines --split val`); the fine-tuned row comes from `reports/yolo_finetune_comparison.csv`. The best classical model (SVM, F1 0.58) is far behind even the 10-epoch YOLO11n (F1 0.86). Test-split numbers for the classical models were not computed.
-
-## Reproducing our results
-
-Tested with Python 3.10. Training used an Apple M-series GPU (`mps`); the scripts pick CUDA or CPU automatically when MPS is not available (CPU is much slower).
-
-### 1. Set up the environment
+Tested with Python 3.10 on macOS (Apple M-series GPU, `mps`); the code falls back to CUDA or CPU. Run these in order
+from a clean clone:
 
 ```bash
 git clone https://github.com/csci1910-barcode/barcode-project.git
 cd barcode-project
 python3.10 -m venv .venv
 source .venv/bin/activate
-pip install -r requirements.txt
+make requirements                         # pinned versions from requirements.txt
+make data                                 # data-v2.zip from the v2-files release -> data/ (430 MB)
+make weights                              # weights-v2.zip: every trained checkpoint -> runs/detect/ (760 MB)
+python -m barcode.modeling.final_eval     # ~10 min on an M-series GPU
 ```
 
-`requirements.txt` pins `opencv-python<5`: OpenCV 5 removed `HOGDescriptor`, which the classical baselines need.
+`final_eval` scores the 12 frozen detector runs (seeds 0–2 of each model) and fits the SVM and MLP baselines (seeds
+0–2) on the training tiles, then writes `reports/final_eval_summary.csv` (the table above and the lab-shelf Table 6),
+`reports/final_eval_pairs.csv` (Table 4) and the per-run and per-photo files. It tunes nothing: each run's tile
+confidence is read from the committed validation scores (`reports/deep_models_seeds_val.csv`,
+`reports/yolo11n_v2_seeds_val.csv`). `python -m barcode.modeling.final_eval --dry-run` lists the runs and confidences
+without scoring.
 
-### 2. Data (already in the repo, no download needed)
+**The validation table (report Table 2)** from the same downloads: `python -m barcode.modeling.score_seeds` (YOLO11m,
+RF-DETR Small, RT-DETR-L), `python -m barcode.modeling.ablation summary` (YOLO11n and the ablation arms) and
+`make checkpoint` (split v2 and the tile baselines).
 
-Where the data comes from:
-
-| Dataset | Used for | Source | License |
-|---|---|---|---|
-| Retail shelf availability (Roboflow Universe, v2, exported January 2024) | the `gap` labels: 4,588 images, COCO format, resized to 416×416 | https://universe.roboflow.com/srm-university-52jqz/retail-shelf-avialability | CC BY 4.0 |
-| SKU-110K (Goldman et al., CVPR 2019) | 57 fully stocked shelves used as "no gap" images | https://platform.ultralytics.com/ultralytics/datasets/sku110k (download used here), original code and data: https://github.com/eg4000/SKU110K_CVPR19, paper: https://arxiv.org/abs/1904.00853 | see the original repository |
-
-The Roboflow link is the one given in the export's own `README.dataset.txt` (note the dataset's spelling "avialability"). Roboflow Universe blocks automated requests, so the link may need to be opened in a browser.
-
-- `data/raw/retail-shelf-availability-coco/`: the Roboflow export, as downloaded.
-- `data/interim/retail-gap/`: `manifest.csv` (duplicate groups, scene, brightness, final split) and `sku110k_negatives.csv` (the 57 fully stocked shelves).
-- `data/processed/retail-gap/`: the cleaned YOLO-format dataset the models train on (split v2: 2,862 train / 154 val / 157 test images, one class `gap`), described by `data.yaml`.
-- `data/processed/shift-lab/`: the held-out distribution-shift set (109 lab-shelf photos), evaluated once at the end.
-
-To rebuild the processed data from the raw export, run `python -m barcode.split` (reads the saved index `data/interim/retail-gap/manifest.csv`; full details in [data/README.md](data/README.md)). The index itself was written by `notebooks/eda/1.0-qp-eda-and-cleaning.ipynb` (fixed `SEED = 42`), which also derives the duplicate rules. The extra checks (split comparison, size shortcut, gap statistics) are in `notebooks/eda/1.1-extra-eda-cleaned-data.ipynb`. Re-running section 7 of notebook 1.0 (the SKU-110K selection) also needs the SKU-110K images, which are not in git (18 GB): `python -m barcode.dataset`. Its image links expire, so see the docstring in `barcode/dataset.py` for getting a fresh export.
-
-### 3. Baseline YOLO11n (optional: the trained weights are committed)
+**Everything from scratch** (each detector run takes 2–5 hours on a laptop GPU; one job at a time):
 
 ```bash
-yolo detect train model=yolo11n.pt data=data/processed/retail-gap/data.yaml \
-    epochs=10 imgsz=640 batch=16 device=mps name=baseline-yolo11n seed=0
+make checkpoint                                                # split v2 from the raw export + tile baselines (Table 2 baselines)
+python -m barcode.modeling.ablation train base --seeds 0,1,2   # YOLO11n; also `train scratch` and `train nomosaic` (Table 5)
+python -m barcode.modeling.ablation summary
+python -m barcode.modeling.detectors train yolo11m --seed 0    # and --seed 1, --seed 2; the same for rtdetr-l
+make rfdetr-env                                                # once: RF-DETR training needs its own environment
+.venv-rfdetr/bin/python -m barcode.modeling.train_rfdetr small --seed 0   # and --seed 1, --seed 2
+python -m barcode.modeling.score_seeds                         # validation, seeds 0-2 (Table 2)
+python -m barcode.modeling.final_eval                          # test and lab shelf (Tables 3, 4, 6)
+python -m barcode.plots training-curves                        # Figure 3
+python -m barcode.modeling.interpret probe                     # Table 8; also `insertion` (Figure 5), `randomization` (Figure 6)
 ```
 
-All settings of the original run are in `runs/detect/baseline-yolo11n/args.yaml`. Training on MPS is not bit-exact, so expect small differences.
+Seeds are fixed in every command (split seed 42; training and baseline seeds 0, 1, 2). Training on MPS is not bit-exact,
+so retrained runs differ slightly from ours; the downloaded checkpoints reproduce the reported numbers. Every run behind
+a reported number is logged in [experiments/README.md](experiments/README.md) (E1–E24).
 
-### 4. Fine-tune and compare with the baseline
+## Demo: a local website
 
 ```bash
-python -m barcode.modeling.finetune_yolo11n train      # 50 epochs, then compares (about 1.8 h on an M-series Mac)
-python -m barcode.modeling.finetune_yolo11n compare    # comparison only, using the weights in runs/detect/
+make weights    # once
+make app        # then open http://127.0.0.1:8000  (add --cpu: python -m barcode.app.server --cpu)
 ```
 
-This writes `runs/detect/finetune-yolo11n/` and `reports/yolo_finetune_comparison.csv`.
+Pick a validation photo or drop in your own shelf photo. Each detector draws the gaps it finds, the share of the shelf
+that is empty and a restock alert; two matrices compare the models. Everything runs on this computer: no accounts,
+nothing uploaded. The page is plain HTML/CSS/JS in `frontend/`, served by `barcode/app/server.py`.
 
-### 5. Classical baselines vs. YOLO (tile-level task)
+![Demo: RF-DETR Small on a validation photo, the stat tiles and the model matrices](reports/figures/demo/demo-light.jpg)
 
-```bash
-python -m barcode.modeling.baselines --split val
-python -m barcode.modeling.baselines --split test --weights runs/detect/finetune-yolo11n/weights/best.pt --yolo-conf 0.45
-```
+## Repository layout
 
-The first command writes `reports/baselines_tiles_val.csv` (Naive Bayes, logistic regression, decision tree, random forest, SVM and the baseline YOLO11n).
-
-### 6. The new deep models (YOLO11m, RF-DETR Small, RT-DETR-L)
-
-```bash
-make rfdetr-env       # once: .venv-rfdetr for RF-DETR training (rfdetr[train] needs OpenCV 5, baselines.py needs < 5)
-make train-models     # one GPU job at a time: ~3.7 h + ~4.3 h + ~4 h on an M4 Pro
-make compare-models   # every run in runs/detect on validation -> reports/deep_models_val*.csv
-```
-
-Run `compare-models` with nothing else on the GPU, because it times every model. `python -m barcode.modeling.detectors check-map` shows that its scorer reproduces Ultralytics `val()`.
-
-### 7. The demo
-
-`make app`, then open http://127.0.0.1:8000.
-
-Run `make weights` once first: the RF-DETR weights (122 MB) are over GitHub's file limit, so they live in the
-repo's `weights-v1` release. Without them the demo shows the other four models.
-
-## Project Organization
+The layout is Cookiecutter Data Science v2, with three changes: the source package is `barcode/` (CCDS v2 names it
+after the module rather than `src/`), the demo front end lives in `frontend/`, and training runs live in `runs/detect/`
+(Ultralytics' default; weights downloaded by `make weights`).
 
 ```
-├── LICENSE            <- Open-source license if one is chosen
-├── Makefile           <- Makefile with convenience commands like `make data` or `make train`
-├── README.md          <- The top-level README for developers using this project.
-├── data
-│   ├── external       <- Data from third party sources.
-│   ├── interim        <- Intermediate data that has been transformed.
-│   ├── processed      <- The final, canonical data sets for modeling.
-│   └── raw            <- The original, immutable data dump.
-│
-├── docs               <- A default mkdocs project; see www.mkdocs.org for details
-│
-├── frontend           <- The demo page: plain HTML/CSS/JS, no build step (served by barcode/app/server.py)
-│   ├── index.html
-│   └── assets         <- css/ (tokens, layout, components) and js/ (main, api, components, utils)
-│
-├── models             <- Trained and serialized models, model predictions, or model summaries
-│
-├── notebooks          <- Jupyter notebooks. Naming convention is a number (for ordering),
-│                         the creator's initials, and a short `-` delimited description, e.g.
-│                         `1.0-jqp-initial-data-exploration`.
-│
-├── pyproject.toml     <- Project configuration file with package metadata for 
-│                         barcode and configuration for tools like black
-│
-├── references         <- Data dictionaries, manuals, and all other explanatory materials.
-│
-├── reports            <- Generated analysis as HTML, PDF, LaTeX, etc.
-│   └── figures        <- Generated graphics and figures to be used in reporting
-│
-├── requirements.txt   <- The requirements file for reproducing the analysis environment, e.g.
-│                         generated with `pip freeze > requirements.txt`
-│
-├── setup.cfg          <- Configuration file for flake8
-│
-└── barcode   <- Source code for use in this project.
-    │
-    ├── __init__.py             <- Makes barcode a Python module
-    │
-    ├── config.py               <- Store useful variables and configuration
-    │
-    ├── dataset.py              <- Scripts to download or generate data
-    │
-    ├── features.py             <- Code to create features for modeling
-    │
-    ├── app
-    │   └── server.py           <- Local demo server (FastAPI): models, predictions, comparison
-    │
-    ├── modeling                
-    │   ├── __init__.py 
-    │   ├── baselines.py        <- Classical tile baselines and the tile metrics
-    │   ├── detectors.py        <- Train YOLO11m / RT-DETR-L; one scorer for every detector
-    │   ├── finetune_yolo11n.py <- E3 fine-tune and its schedule
-    │   ├── train_rfdetr.py     <- RF-DETR training (runs in .venv-rfdetr)
-    │   ├── predict.py          <- Code to run model inference with trained models          
-    │   └── train.py            <- Code to train models
-    │
-    └── plots.py                <- Code to create visualizations
+├── Makefile             <- requirements, data, weights, checkpoint, train-models, app, ...
+├── README.md
+├── data/                <- not in git except interim/ (the saved index and frozen split); `make data`. See data/README.md
+├── docs/
+│   ├── proposal.md                 <- proposal (course format)
+│   ├── checkpoint.md               <- checkpoint page
+│   ├── interpretability_plan.md    <- the interpretability plan as written in advance, and what was run
+│   ├── ai-usage.md                 <- record of AI tool use
+│   ├── deep-models.md, finetune-yolo11n.md   <- notes on the deep models and the YOLO11n fine-tune
+├── experiments/README.md  <- every run behind a reported number (E1–E24)
+├── frontend/            <- the demo page (served by barcode/app/server.py)
+├── notebooks/           <- numbered by stage, with author initials
+│   ├── eda/1.0-qp-eda-and-cleaning.ipynb, eda/1.1-extra-eda-cleaned-data.ipynb
+│   └── experiments/0.1-team-eda.ipynb, experiments/2.0-tz-validation-interpretability-ablation.ipynb
+├── reports/
+│   ├── final_report.md  <- the final report
+│   ├── *.csv            <- every score file the report cites
+│   ├── interpretability/, validation/   <- probe, insertion, randomisation and notebook results
+│   └── figures/
+├── requirements.txt, pyproject.toml   <- pinned dependencies, package metadata
+├── runs/detect/         <- one folder per training run (args, per-epoch metrics); weights via `make weights`
+└── barcode/             <- source package
+    ├── config.py, dataset.py, split.py, plots.py
+    ├── app/server.py               <- demo server (FastAPI)
+    └── modeling/
+        ├── baselines.py            <- tile baselines and the tile metrics
+        ├── finetune_yolo11n.py     <- YOLO11n E3 recipe
+        ├── ablation.py             <- YOLO11n seeds and the pretraining / mosaic ablation
+        ├── detectors.py            <- YOLO11m / RT-DETR-L training, the shared scorer
+        ├── train_rfdetr.py         <- RF-DETR training (runs in .venv-rfdetr)
+        ├── score_seeds.py          <- validation scores over seeds 0-2
+        ├── final_eval.py           <- the one-time test and lab-shelf scoring
+        └── interpret.py            <- linear probes, insertion and weight-randomisation tests
 ```
-
---------
-

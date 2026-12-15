@@ -61,10 +61,20 @@ create_environment:
 #################################################################################
 
 
-## Make dataset
+# Data and trained weights are not in git; they are assets of the v2-files GitHub release.
+RELEASE = https://github.com/csci1910-barcode/barcode-project/releases/download/v2-files
+
+## Download the data (Roboflow export, split v2, lab shelf, 57 SKU-110K shelves) -> data/ (430 MB)
 .PHONY: data
-data: requirements
-	$(PYTHON_INTERPRETER) barcode/dataset.py
+data:
+	curl -L --fail -o data-v2.zip $(RELEASE)/data-v2.zip
+	unzip -oq data-v2.zip && rm data-v2.zip
+
+
+## Rebuild the SKU-110K download from a fresh Ultralytics export (18 GB; only to redo the selection)
+.PHONY: sku110k
+sku110k: requirements
+	$(PYTHON_INTERPRETER) -m barcode.dataset
 
 
 ## Checkpoint pipeline: raw data -> fixed split v2 -> validation baselines, 3 seeds (~15 min, CPU)
@@ -91,13 +101,11 @@ train-models:
 	$(PYTHON_INTERPRETER) -m barcode.modeling.detectors train rtdetr-l
 
 
-## Download the RF-DETR Small weights (122 MB, over GitHub's file limit) from the GitHub release
-RFDETR_WEIGHTS = runs/detect/rfdetr-small-v2/checkpoint_best_total.pth
+## Download every trained checkpoint behind the report (20 runs) -> runs/detect/ (760 MB)
 .PHONY: weights
 weights:
-	curl -L --fail -o $(RFDETR_WEIGHTS).part \
-		https://github.com/csci1910-barcode/barcode-project/releases/download/weights-v1/checkpoint_best_total.pth
-	mv $(RFDETR_WEIGHTS).part $(RFDETR_WEIGHTS)
+	curl -L --fail -o weights-v2.zip $(RELEASE)/weights-v2.zip
+	unzip -oq weights-v2.zip && rm weights-v2.zip
 
 
 ## Score every trained detector on the validation split -> reports/deep_models_val*.csv

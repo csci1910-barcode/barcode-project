@@ -1,7 +1,13 @@
 # Data
 
-Two public datasets. Everything under `data/` except the full SKU-110K download is in git for the checkpoint, so the
-pipeline runs from a fresh clone without a login (see "Raw data in git" below).
+Two public datasets. No data is in git except the saved split index in `interim/`. Download everything with
+
+```bash
+make data    # data-v2.zip from the v2-files GitHub release (430 MB) -> raw/, processed/, external/
+```
+
+The zip holds exactly the files listed under "Layout" below, as they were when every reported number was produced.
+The steps under "How to download" rebuild the same files from the original sources instead.
 
 ## Sources
 
@@ -17,15 +23,15 @@ pipeline runs from a fresh clone without a login (see "Raw data in git" below).
 
 ## How to download
 
-**Roboflow export** (already in `data/raw/retail-shelf-availability-coco/`):
+**Roboflow export** (in `data-v2.zip`, or from the source):
 1. Open the URL above in a browser (Roboflow blocks scripted requests) and sign in with a free account.
 2. Pick version 2, then **Download Dataset → Format: COCO → Download zip to computer**.
 3. Unzip into `data/raw/retail-shelf-availability-coco/` so it contains `train/`, `valid/`, `test/`, each with `_annotations.coco.json`.
 
 **SKU-110K** (only needed to redo the full-shelf selection in notebook 1.0, section 7; the 57 selected images are
-already in `data/external/sku110k-negatives/`):
+in `data-v2.zip` under `external/sku110k-negatives/`):
 - Ultralytics export: on the Platform page click **Download dataset**, save `sku110k.ndjson` to `data/raw/SKU-110K/`, then
-  run `python -m barcode.dataset`. The image links in the file expire after about a week, so download a fresh file first.
+  run `make sku110k` (`python -m barcode.dataset`). The image links in the file expire after about a week, so download a fresh file first.
 - Or the original archive (13.6 GB, no login): http://trax-geometry.s3.amazonaws.com/cvpr_challenge/SKU110K_fixed.tar.gz
 
 ## Layout
@@ -33,7 +39,7 @@ already in `data/external/sku110k-negatives/`):
 | Folder | Contents | Built by | Size |
 |---|---|---|---|
 | `raw/retail-shelf-availability-coco/` | the Roboflow export, unchanged | download | 146 MB |
-| `raw/SKU-110K/` | `sku110k.ndjson` + `data.yaml` (images not in git) | download / `python -m barcode.dataset` | 61 MB |
+| `raw/SKU-110K/` | `sku110k.ndjson` + `data.yaml` (the 18 GB of images are not in the zip) | download / `python -m barcode.dataset` | 61 MB |
 | `external/sku110k-negatives/` | the 57 selected full shelves, resized to at most 640 px | notebook 1.0, section 7 | 9.4 MB |
 | `interim/retail-gap/manifest.csv` | **saved index**: every Roboflow image's stem, scene, duplicate group, copy cluster, split | notebook 1.0 | |
 | `interim/retail-gap/split_v2.csv` | **the fixed checkpoint split**, one row per image in every set | `python -m barcode.split` | |
@@ -64,8 +70,10 @@ already in `data/external/sku110k-negatives/`):
 - **Changed from the pre-checkpoint split (v1):** the lab images were removed from train/val/test into shift-lab. The store
   photos keep the same split, so val and test are the same store photos as in v1.
 
-## Raw data in git
+## Not in git
 
-The assignment asks for raw data not to be committed. For the checkpoint we keep the Roboflow export (CC BY 4.0, 146 MB)
-in git so the one-command pipeline runs from a fresh clone without a Roboflow login. It will be removed before the final
-submission, and the pipeline will then start with the download steps above.
+Raw data, processed data and model weights were in git for the checkpoint and were removed for the final submission
+(2026-12-14); they are now the `data-v2.zip` and `weights-v2.zip` assets of the
+[v2-files release](https://github.com/csci1910-barcode/barcode-project/releases/tag/v2-files) (`make data`,
+`make weights`). Only `interim/retail-gap/*.csv` (the saved index and the frozen split) stays tracked. SKU-110K images
+are for academic, non-commercial use only (see the original repository's terms).

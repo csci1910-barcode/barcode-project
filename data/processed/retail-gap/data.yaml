@@ -1,8 +1,0 @@
-# retail-gap, checkpoint split v2: built by `python -m barcode.split`
-# store photos + SKU-110K full shelves; the lab shelf is held out in ../shift-lab
-train: images/train
-val: images/val
-test: images/test
-
-names:
-  0: gap
